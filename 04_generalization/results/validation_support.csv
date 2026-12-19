@@ -1,0 +1,9 @@
+cohort,methods,common_min,common_max,positive_overlap
+Active,Seasonal naive / Weekday mean / ARIMA,713.1765873015873,2174.378968253968,True
+Active,Seasonal naive / Weekday mean,683.5099206349206,2174.378968253968,True
+Active,Seasonal naive / ARIMA,713.1765873015873,2290.3253968253966,True
+Active,Weekday mean / ARIMA,713.1765873015873,2174.378968253968,True
+Slower-moving,Seasonal naive / Weekday mean / ARIMA,92.59126984126983,42.023809523809526,False
+Slower-moving,Seasonal naive / Weekday mean,92.59126984126983,162.09126984126985,True
+Slower-moving,Seasonal naive / ARIMA,92.59126984126983,42.023809523809526,False
+Slower-moving,Weekday mean / ARIMA,40.529761904761905,42.023809523809526,True

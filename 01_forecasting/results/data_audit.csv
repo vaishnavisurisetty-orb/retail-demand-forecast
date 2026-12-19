@@ -1,0 +1,10 @@
+metric,value
+raw_lines_Year 2009-2010,525461
+raw_lines_Year 2010-2011,541910
+raw_lines,1067371
+eligible_lines,955851
+excluded_lines,111520
+eligible_skus,4696
+nonzero_sku_days,503188
+first_eligible_date,2009-12-01
+last_eligible_date,2011-12-09

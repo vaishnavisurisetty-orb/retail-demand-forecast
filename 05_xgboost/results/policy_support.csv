@@ -1,0 +1,19 @@
+calibration_period,cohort,xgboost_model,baseline,common_min,common_max,overlap
+Aug–Sep calibration,Original active,XGBoost,Seasonal naive,779.0583333333333,2271.1,True
+Aug–Sep calibration,Original active,XGBoost,Weekday mean,667.2583333333333,2271.1,True
+Aug–Sep calibration,Original active,XGBoost,ARIMA,688.8119047619048,2110.0666666666666,True
+Aug–Sep calibration,Original active,XGBoost + Optuna,Seasonal naive,779.0583333333333,2195.508333333333,True
+Aug–Sep calibration,Original active,XGBoost + Optuna,Weekday mean,648.5535714285714,2195.508333333333,True
+Aug–Sep calibration,Original active,XGBoost + Optuna,ARIMA,688.8119047619048,2110.0666666666666,True
+Jan–Feb calibration,Active,XGBoost,Seasonal naive,683.5099206349206,1657.642857142857,True
+Jan–Feb calibration,Active,XGBoost,Weekday mean,567.8690476190476,1657.642857142857,True
+Jan–Feb calibration,Active,XGBoost,ARIMA,713.1765873015873,1657.642857142857,True
+Jan–Feb calibration,Active,XGBoost + Optuna,Seasonal naive,683.5099206349206,1203.045634920635,True
+Jan–Feb calibration,Active,XGBoost + Optuna,Weekday mean,567.8690476190476,1203.045634920635,True
+Jan–Feb calibration,Active,XGBoost + Optuna,ARIMA,713.1765873015873,1203.045634920635,True
+Jan–Feb calibration,Slower-moving,XGBoost,Seasonal naive,92.59126984126983,117.95833333333333,True
+Jan–Feb calibration,Slower-moving,XGBoost,Weekday mean,40.529761904761905,117.95833333333333,True
+Jan–Feb calibration,Slower-moving,XGBoost,ARIMA,30.125,42.023809523809526,True
+Jan–Feb calibration,Slower-moving,XGBoost + Optuna,Seasonal naive,92.59126984126983,109.875,True
+Jan–Feb calibration,Slower-moving,XGBoost + Optuna,Weekday mean,40.529761904761905,109.875,True
+Jan–Feb calibration,Slower-moving,XGBoost + Optuna,ARIMA,28.208333333333332,42.023809523809526,True

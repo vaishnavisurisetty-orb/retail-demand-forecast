@@ -1,0 +1,1297 @@
+sku,origin,model,forecast_7,forecast_14,fallback,actual_7,actual_14,period,cohort
+17003,2011-01-02,Seasonal naive,0.0,0.0,False,864,872,Validation,Active
+17003,2011-01-09,Seasonal naive,864.0,1728.0,False,8,839,Validation,Active
+17003,2011-01-16,Seasonal naive,8.0,16.0,False,831,2271,Validation,Active
+17003,2011-01-23,Seasonal naive,831.0,1662.0,False,1440,1550,Validation,Active
+17003,2011-01-30,Seasonal naive,1440.0,2880.0,False,110,110,Validation,Active
+17003,2011-02-06,Seasonal naive,110.0,220.0,False,0,254,Validation,Active
+21212,2011-01-02,Seasonal naive,0.0,0.0,False,252,583,Validation,Active
+21212,2011-01-09,Seasonal naive,252.0,504.0,False,331,476,Validation,Active
+21212,2011-01-16,Seasonal naive,331.0,662.0,False,145,678,Validation,Active
+21212,2011-01-23,Seasonal naive,145.0,290.0,False,533,1019,Validation,Active
+21212,2011-01-30,Seasonal naive,533.0,1066.0,False,486,785,Validation,Active
+21212,2011-02-06,Seasonal naive,486.0,972.0,False,299,633,Validation,Active
+22086,2011-01-02,Seasonal naive,0.0,0.0,False,16,22,Validation,Active
+22086,2011-01-09,Seasonal naive,16.0,32.0,False,6,8,Validation,Active
+22086,2011-01-16,Seasonal naive,6.0,12.0,False,2,2,Validation,Active
+22086,2011-01-23,Seasonal naive,2.0,4.0,False,0,0,Validation,Active
+22086,2011-01-30,Seasonal naive,0.0,0.0,False,0,0,Validation,Active
+22086,2011-02-06,Seasonal naive,0.0,0.0,False,0,2,Validation,Active
+22197,2011-01-02,Seasonal naive,0.0,0.0,False,795,1139,Validation,Active
+22197,2011-01-09,Seasonal naive,795.0,1590.0,False,344,595,Validation,Active
+22197,2011-01-16,Seasonal naive,344.0,688.0,False,251,490,Validation,Active
+22197,2011-01-23,Seasonal naive,251.0,502.0,False,239,346,Validation,Active
+22197,2011-01-30,Seasonal naive,239.0,478.0,False,107,334,Validation,Active
+22197,2011-02-06,Seasonal naive,107.0,214.0,False,227,1267,Validation,Active
+22616,2011-01-02,Seasonal naive,0.0,0.0,False,110,211,Validation,Active
+22616,2011-01-09,Seasonal naive,110.0,220.0,False,101,162,Validation,Active
+22616,2011-01-16,Seasonal naive,101.0,202.0,False,61,206,Validation,Active
+22616,2011-01-23,Seasonal naive,61.0,122.0,False,145,1113,Validation,Active
+22616,2011-01-30,Seasonal naive,145.0,290.0,False,968,1531,Validation,Active
+22616,2011-02-06,Seasonal naive,968.0,1936.0,False,563,1577,Validation,Active
+22952,2011-01-02,Seasonal naive,0.0,0.0,False,6,6,Validation,Active
+22952,2011-01-09,Seasonal naive,6.0,12.0,False,0,1,Validation,Active
+22952,2011-01-16,Seasonal naive,0.0,0.0,False,1,3,Validation,Active
+22952,2011-01-23,Seasonal naive,1.0,2.0,False,2,2,Validation,Active
+22952,2011-01-30,Seasonal naive,2.0,4.0,False,0,1,Validation,Active
+22952,2011-02-06,Seasonal naive,0.0,0.0,False,1,1,Validation,Active
+84077,2011-01-02,Seasonal naive,0.0,0.0,False,625,818,Validation,Active
+84077,2011-01-09,Seasonal naive,625.0,1250.0,False,193,193,Validation,Active
+84077,2011-01-16,Seasonal naive,193.0,386.0,False,0,530,Validation,Active
+84077,2011-01-23,Seasonal naive,0.0,0.0,False,530,3318,Validation,Active
+84077,2011-01-30,Seasonal naive,530.0,1060.0,False,2788,2836,Validation,Active
+84077,2011-02-06,Seasonal naive,2788.0,5576.0,False,48,472,Validation,Active
+84347,2011-01-02,Seasonal naive,0.0,0.0,False,9,22,Validation,Active
+84347,2011-01-09,Seasonal naive,9.0,18.0,False,13,24,Validation,Active
+84347,2011-01-16,Seasonal naive,13.0,26.0,False,11,12,Validation,Active
+84347,2011-01-23,Seasonal naive,11.0,22.0,False,1,13,Validation,Active
+84347,2011-01-30,Seasonal naive,1.0,2.0,False,12,23,Validation,Active
+84347,2011-02-06,Seasonal naive,12.0,24.0,False,11,16,Validation,Active
+84879,2011-01-02,Seasonal naive,0.0,0.0,False,480,882,Validation,Active
+84879,2011-01-09,Seasonal naive,480.0,960.0,False,402,541,Validation,Active
+84879,2011-01-16,Seasonal naive,402.0,804.0,False,139,483,Validation,Active
+84879,2011-01-23,Seasonal naive,139.0,278.0,False,344,1049,Validation,Active
+84879,2011-01-30,Seasonal naive,344.0,688.0,False,705,865,Validation,Active
+84879,2011-02-06,Seasonal naive,705.0,1410.0,False,160,724,Validation,Active
+84991,2011-01-02,Seasonal naive,0.0,0.0,False,170,464,Validation,Active
+84991,2011-01-09,Seasonal naive,170.0,340.0,False,294,328,Validation,Active
+84991,2011-01-16,Seasonal naive,294.0,588.0,False,34,158,Validation,Active
+84991,2011-01-23,Seasonal naive,34.0,68.0,False,124,461,Validation,Active
+84991,2011-01-30,Seasonal naive,124.0,248.0,False,337,420,Validation,Active
+84991,2011-02-06,Seasonal naive,337.0,674.0,False,83,318,Validation,Active
+85099B,2011-01-02,Seasonal naive,0.0,0.0,False,1354,1539,Validation,Active
+85099B,2011-01-09,Seasonal naive,1354.0,2708.0,False,185,459,Validation,Active
+85099B,2011-01-16,Seasonal naive,185.0,370.0,False,274,756,Validation,Active
+85099B,2011-01-23,Seasonal naive,274.0,548.0,False,482,1427,Validation,Active
+85099B,2011-01-30,Seasonal naive,482.0,964.0,False,945,1223,Validation,Active
+85099B,2011-02-06,Seasonal naive,945.0,1890.0,False,278,1251,Validation,Active
+85123A,2011-01-02,Seasonal naive,0.0,0.0,False,967,4296,Validation,Active
+85123A,2011-01-09,Seasonal naive,967.0,1934.0,False,3329,3729,Validation,Active
+85123A,2011-01-16,Seasonal naive,3329.0,6658.0,False,400,922,Validation,Active
+85123A,2011-01-23,Seasonal naive,400.0,800.0,False,522,1072,Validation,Active
+85123A,2011-01-30,Seasonal naive,522.0,1044.0,False,550,1053,Validation,Active
+85123A,2011-02-06,Seasonal naive,550.0,1100.0,False,503,830,Validation,Active
+17003,2011-01-02,Weekday mean,127.0,254.0,False,864,872,Validation,Active
+17003,2011-01-09,Weekday mean,238.5,477.0,False,8,839,Validation,Active
+17003,2011-01-16,Weekday mean,218.0,436.0,False,831,2271,Validation,Active
+17003,2011-01-23,Weekday mean,425.75,851.5,False,1440,1550,Validation,Active
+17003,2011-01-30,Weekday mean,785.75,1571.5,False,110,110,Validation,Active
+17003,2011-02-06,Weekday mean,597.25,1194.5,False,0,254,Validation,Active
+21212,2011-01-02,Weekday mean,750.0,1500.0,False,252,583,Validation,Active
+21212,2011-01-09,Weekday mean,425.75,851.5,False,331,476,Validation,Active
+21212,2011-01-16,Weekday mean,402.5,805.0,False,145,678,Validation,Active
+21212,2011-01-23,Weekday mean,182.0,364.0,False,533,1019,Validation,Active
+21212,2011-01-30,Weekday mean,315.25,630.5,False,486,785,Validation,Active
+21212,2011-02-06,Weekday mean,373.75,747.5,False,299,633,Validation,Active
+22086,2011-01-02,Weekday mean,634.25,1268.5,False,16,22,Validation,Active
+22086,2011-01-09,Weekday mean,184.5,369.0,False,6,8,Validation,Active
+22086,2011-01-16,Weekday mean,36.75,73.5,False,2,2,Validation,Active
+22086,2011-01-23,Weekday mean,6.0,12.0,False,0,0,Validation,Active
+22086,2011-01-30,Weekday mean,6.0,12.0,False,0,0,Validation,Active
+22086,2011-02-06,Weekday mean,2.0,4.0,False,0,2,Validation,Active
+22197,2011-01-02,Weekday mean,706.25,1412.5,False,795,1139,Validation,Active
+22197,2011-01-09,Weekday mean,495.0,990.0,False,344,595,Validation,Active
+22197,2011-01-16,Weekday mean,335.75,671.5,False,251,490,Validation,Active
+22197,2011-01-23,Weekday mean,347.5,695.0,False,239,346,Validation,Active
+22197,2011-01-30,Weekday mean,407.25,814.5,False,107,334,Validation,Active
+22197,2011-02-06,Weekday mean,235.25,470.5,False,227,1267,Validation,Active
+22616,2011-01-02,Weekday mean,524.75,1049.5,False,110,211,Validation,Active
+22616,2011-01-09,Weekday mean,415.0,830.0,False,101,162,Validation,Active
+22616,2011-01-16,Weekday mean,402.5,805.0,False,61,206,Validation,Active
+22616,2011-01-23,Weekday mean,68.0,136.0,False,145,1113,Validation,Active
+22616,2011-01-30,Weekday mean,104.25,208.5,False,968,1531,Validation,Active
+22616,2011-02-06,Weekday mean,318.75,637.5,False,563,1577,Validation,Active
+22952,2011-01-02,Weekday mean,284.0,568.0,False,6,6,Validation,Active
+22952,2011-01-09,Weekday mean,104.0,208.0,False,0,1,Validation,Active
+22952,2011-01-16,Weekday mean,7.75,15.5,False,1,3,Validation,Active
+22952,2011-01-23,Weekday mean,1.75,3.5,False,2,2,Validation,Active
+22952,2011-01-30,Weekday mean,2.25,4.5,False,0,1,Validation,Active
+22952,2011-02-06,Weekday mean,0.75,1.5,False,1,1,Validation,Active
+84077,2011-01-02,Weekday mean,378.0,756.0,False,625,818,Validation,Active
+84077,2011-01-09,Weekday mean,318.5,637.0,False,193,193,Validation,Active
+84077,2011-01-16,Weekday mean,229.5,459.0,False,0,530,Validation,Active
+84077,2011-01-23,Weekday mean,204.5,409.0,False,530,3318,Validation,Active
+84077,2011-01-30,Weekday mean,337.0,674.0,False,2788,2836,Validation,Active
+84077,2011-02-06,Weekday mean,877.75,1755.5,False,48,472,Validation,Active
+84347,2011-01-02,Weekday mean,501.0,1002.0,False,9,22,Validation,Active
+84347,2011-01-09,Weekday mean,239.5,479.0,False,13,24,Validation,Active
+84347,2011-01-16,Weekday mean,51.5,103.0,False,11,12,Validation,Active
+84347,2011-01-23,Weekday mean,8.25,16.5,False,1,13,Validation,Active
+84347,2011-01-30,Weekday mean,8.5,17.0,False,12,23,Validation,Active
+84347,2011-02-06,Weekday mean,9.25,18.5,False,11,16,Validation,Active
+84879,2011-01-02,Weekday mean,477.75,955.5,False,480,882,Validation,Active
+84879,2011-01-09,Weekday mean,277.5,555.0,False,402,541,Validation,Active
+84879,2011-01-16,Weekday mean,224.5,449.0,False,139,483,Validation,Active
+84879,2011-01-23,Weekday mean,255.25,510.5,False,344,1049,Validation,Active
+84879,2011-01-30,Weekday mean,341.25,682.5,False,705,865,Validation,Active
+84879,2011-02-06,Weekday mean,397.5,795.0,False,160,724,Validation,Active
+84991,2011-01-02,Weekday mean,297.75,595.5,False,170,464,Validation,Active
+84991,2011-01-09,Weekday mean,241.5,483.0,False,294,328,Validation,Active
+84991,2011-01-16,Weekday mean,243.75,487.5,False,34,158,Validation,Active
+84991,2011-01-23,Weekday mean,124.5,249.0,False,124,461,Validation,Active
+84991,2011-01-30,Weekday mean,155.5,311.0,False,337,420,Validation,Active
+84991,2011-02-06,Weekday mean,197.25,394.5,False,83,318,Validation,Active
+85099B,2011-01-02,Weekday mean,536.25,1072.5,False,1354,1539,Validation,Active
+85099B,2011-01-09,Weekday mean,482.75,965.5,False,185,459,Validation,Active
+85099B,2011-01-16,Weekday mean,427.25,854.5,False,274,756,Validation,Active
+85099B,2011-01-23,Weekday mean,453.25,906.5,False,482,1427,Validation,Active
+85099B,2011-01-30,Weekday mean,573.75,1147.5,False,945,1223,Validation,Active
+85099B,2011-02-06,Weekday mean,471.5,943.0,False,278,1251,Validation,Active
+85123A,2011-01-02,Weekday mean,903.25,1806.5,False,967,4296,Validation,Active
+85123A,2011-01-09,Weekday mean,644.0,1288.0,False,3329,3729,Validation,Active
+85123A,2011-01-16,Weekday mean,1117.5,2235.0,False,400,922,Validation,Active
+85123A,2011-01-23,Weekday mean,1174.0,2348.0,False,522,1072,Validation,Active
+85123A,2011-01-30,Weekday mean,1304.5,2609.0,False,550,1053,Validation,Active
+85123A,2011-02-06,Weekday mean,1200.25,2400.5,False,503,830,Validation,Active
+17003,2011-01-02,ARIMA,880.9105546837177,1759.2075521928327,False,864,872,Validation,Active
+17003,2011-01-09,ARIMA,880.2287258480944,1758.5290166813334,False,8,839,Validation,Active
+17003,2011-01-16,ARIMA,865.9877240781738,1729.4121032233827,False,831,2271,Validation,Active
+17003,2011-01-23,ARIMA,862.035324868389,1721.117644006472,False,1440,1550,Validation,Active
+17003,2011-01-30,ARIMA,863.3716158977346,1724.6166566092552,False,110,110,Validation,Active
+17003,2011-02-06,ARIMA,863.7416075959446,1724.8079024901485,False,0,254,Validation,Active
+21212,2011-01-02,ARIMA,886.2085413463255,1784.2083015872834,False,252,583,Validation,Active
+21212,2011-01-09,ARIMA,877.382389522036,1764.9457795241503,False,331,476,Validation,Active
+21212,2011-01-16,ARIMA,865.2348775909699,1743.6720397407548,False,145,678,Validation,Active
+21212,2011-01-23,ARIMA,854.3404234337809,1721.7894815192692,False,533,1019,Validation,Active
+21212,2011-01-30,ARIMA,848.521928489095,1710.7717110471206,False,486,785,Validation,Active
+21212,2011-02-06,ARIMA,842.127619677794,1698.4940304790252,False,299,633,Validation,Active
+22086,2011-01-02,ARIMA,140.0401566764693,327.4039501238485,False,16,22,Validation,Active
+22086,2011-01-09,ARIMA,105.7846315246151,262.12901109428645,False,6,8,Validation,Active
+22086,2011-01-16,ARIMA,90.01652503168816,231.42534643129872,False,2,2,Validation,Active
+22086,2011-01-23,ARIMA,82.49487883827184,216.1081343605975,False,0,0,Validation,Active
+22086,2011-01-30,ARIMA,78.69831955084346,207.84591606157824,False,0,0,Validation,Active
+22086,2011-02-06,ARIMA,76.4228206663405,202.3527536462569,False,0,2,Validation,Active
+22197,2011-01-02,ARIMA,529.5245949143318,1063.8952037994527,False,795,1139,Validation,Active
+22197,2011-01-09,ARIMA,613.2756151065726,1221.184852591164,False,344,595,Validation,Active
+22197,2011-01-16,ARIMA,547.3410142706111,1097.0233433582193,False,251,490,Validation,Active
+22197,2011-01-23,ARIMA,470.41090584920363,952.5780545476648,False,239,346,Validation,Active
+22197,2011-01-30,ARIMA,416.3981785298257,851.0927276600783,False,107,334,Validation,Active
+22197,2011-02-06,ARIMA,347.6225265569426,721.5129955769162,False,227,1267,Validation,Active
+22616,2011-01-02,ARIMA,408.1366057793317,796.1531215064962,False,110,211,Validation,Active
+22616,2011-01-09,ARIMA,277.1771486344458,552.1165326898875,False,101,162,Validation,Active
+22616,2011-01-16,ARIMA,220.20405484331133,448.93130222613036,False,61,206,Validation,Active
+22616,2011-01-23,ARIMA,180.25465472494707,376.95349794288546,False,145,1113,Validation,Active
+22616,2011-01-30,ARIMA,184.7659889755127,384.5653795688416,False,968,1531,Validation,Active
+22616,2011-02-06,ARIMA,436.2871050474337,841.1681903694197,False,563,1577,Validation,Active
+22952,2011-01-02,ARIMA,88.04758879775478,232.02843091511858,False,6,6,Validation,Active
+22952,2011-01-09,ARIMA,85.41145834976282,225.82263540499713,False,0,1,Validation,Active
+22952,2011-01-16,ARIMA,80.91634836730529,216.40530851148918,False,1,3,Validation,Active
+22952,2011-01-23,ARIMA,78.97320927000631,211.38752792619306,False,2,2,Validation,Active
+22952,2011-01-30,ARIMA,78.14671954898832,208.4556768227146,False,0,1,Validation,Active
+22952,2011-02-06,ARIMA,75.51049890715946,202.35226472204076,False,1,1,Validation,Active
+84077,2011-01-02,ARIMA,994.1357119671604,1986.8041771625926,False,625,818,Validation,Active
+84077,2011-01-09,ARIMA,987.9008519147737,1974.2937042007165,False,193,193,Validation,Active
+84077,2011-01-16,ARIMA,974.0895353562826,1946.8349789039958,False,0,530,Validation,Active
+84077,2011-01-23,ARIMA,957.3941516922974,1913.6713023593907,False,530,3318,Validation,Active
+84077,2011-01-30,ARIMA,950.3771577870014,1899.6460140295349,False,2788,2836,Validation,Active
+84077,2011-02-06,ARIMA,981.7346593999703,1961.6998583754037,False,48,472,Validation,Active
+84347,2011-01-02,ARIMA,432.65402095684396,865.6662404433634,False,9,22,Validation,Active
+84347,2011-01-09,ARIMA,425.3934013184078,851.1560051448423,False,13,24,Validation,Active
+84347,2011-01-16,ARIMA,418.392248759928,837.1638573366066,False,11,12,Validation,Active
+84347,2011-01-23,ARIMA,411.69099462477385,823.733459670353,False,1,13,Validation,Active
+84347,2011-01-30,ARIMA,404.98640333665134,810.371002496961,False,12,23,Validation,Active
+84347,2011-02-06,ARIMA,398.55980940291164,797.5252393054124,False,11,16,Validation,Active
+84879,2011-01-02,ARIMA,735.2170326961126,1527.354770226727,False,480,882,Validation,Active
+84879,2011-01-09,ARIMA,766.146347120499,1553.4658648646937,False,402,541,Validation,Active
+84879,2011-01-16,ARIMA,695.9368617970047,1448.6034139293317,False,139,483,Validation,Active
+84879,2011-01-23,ARIMA,732.9921124805145,1503.0629984196478,False,344,1049,Validation,Active
+84879,2011-01-30,ARIMA,720.6970944347676,1483.554111064846,False,705,865,Validation,Active
+84879,2011-02-06,ARIMA,712.6013633139912,1474.4314265525968,False,160,724,Validation,Active
+84991,2011-01-02,ARIMA,514.317371518486,1028.4238504894781,False,170,464,Validation,Active
+84991,2011-01-09,ARIMA,508.27301073396313,1016.6093434581494,False,294,328,Validation,Active
+84991,2011-01-16,ARIMA,504.92579009463236,1009.7208211052399,False,34,158,Validation,Active
+84991,2011-01-23,ARIMA,496.83296028588313,994.0895716192874,False,124,461,Validation,Active
+84991,2011-01-30,ARIMA,490.7842085200265,982.2172221356975,False,337,420,Validation,Active
+84991,2011-02-06,ARIMA,488.03632071781806,976.9430060816105,False,83,318,Validation,Active
+85099B,2011-01-02,ARIMA,805.9439517865685,1639.6866706907103,False,1354,1539,Validation,Active
+85099B,2011-01-09,ARIMA,826.2485894471693,1670.0599058983164,False,185,459,Validation,Active
+85099B,2011-01-16,ARIMA,806.3939308283685,1639.3169027610002,False,274,756,Validation,Active
+85099B,2011-01-23,ARIMA,821.239131443694,1645.8029556600677,False,482,1427,Validation,Active
+85099B,2011-01-30,ARIMA,790.5050180711489,1610.0114341414424,False,945,1223,Validation,Active
+85099B,2011-02-06,ARIMA,808.0655524640101,1628.6366832873516,False,278,1251,Validation,Active
+85123A,2011-01-02,ARIMA,979.1114768224581,1991.10301211618,False,967,4296,Validation,Active
+85123A,2011-01-09,ARIMA,1000.2717862757238,2012.2261595699592,False,3329,3729,Validation,Active
+85123A,2011-01-16,ARIMA,1034.3984451319332,2078.358883137009,False,400,922,Validation,Active
+85123A,2011-01-23,ARIMA,1025.607897425626,2059.1836614367508,False,522,1072,Validation,Active
+85123A,2011-01-30,ARIMA,1023.5712678424441,2049.1519446668744,False,550,1053,Validation,Active
+85123A,2011-02-06,ARIMA,1008.7692482315572,2026.7568316262632,False,503,830,Validation,Active
+16011,2011-01-02,Seasonal naive,0.0,0.0,False,0,167,Validation,Slower-moving
+16011,2011-01-09,Seasonal naive,0.0,0.0,False,167,167,Validation,Slower-moving
+16011,2011-01-16,Seasonal naive,167.0,334.0,False,0,24,Validation,Slower-moving
+16011,2011-01-23,Seasonal naive,0.0,0.0,False,24,24,Validation,Slower-moving
+16011,2011-01-30,Seasonal naive,24.0,48.0,False,0,96,Validation,Slower-moving
+16011,2011-02-06,Seasonal naive,0.0,0.0,False,96,96,Validation,Slower-moving
+20653,2011-01-02,Seasonal naive,0.0,0.0,False,10,15,Validation,Slower-moving
+20653,2011-01-09,Seasonal naive,10.0,20.0,False,5,7,Validation,Slower-moving
+20653,2011-01-16,Seasonal naive,5.0,10.0,False,2,2,Validation,Slower-moving
+20653,2011-01-23,Seasonal naive,2.0,4.0,False,0,0,Validation,Slower-moving
+20653,2011-01-30,Seasonal naive,0.0,0.0,False,0,1,Validation,Slower-moving
+20653,2011-02-06,Seasonal naive,0.0,0.0,False,1,1,Validation,Slower-moving
+20857,2011-01-02,Seasonal naive,0.0,0.0,False,15,15,Validation,Slower-moving
+20857,2011-01-09,Seasonal naive,15.0,30.0,False,0,0,Validation,Slower-moving
+20857,2011-01-16,Seasonal naive,0.0,0.0,False,0,0,Validation,Slower-moving
+20857,2011-01-23,Seasonal naive,0.0,0.0,False,0,0,Validation,Slower-moving
+20857,2011-01-30,Seasonal naive,0.0,0.0,False,0,1,Validation,Slower-moving
+20857,2011-02-06,Seasonal naive,0.0,0.0,False,1,6,Validation,Slower-moving
+21873,2011-01-02,Seasonal naive,0.0,0.0,False,149,167,Validation,Slower-moving
+21873,2011-01-09,Seasonal naive,149.0,298.0,False,18,61,Validation,Slower-moving
+21873,2011-01-16,Seasonal naive,18.0,36.0,False,43,46,Validation,Slower-moving
+21873,2011-01-23,Seasonal naive,43.0,86.0,False,3,5,Validation,Slower-moving
+21873,2011-01-30,Seasonal naive,3.0,6.0,False,2,20,Validation,Slower-moving
+21873,2011-02-06,Seasonal naive,2.0,4.0,False,18,30,Validation,Slower-moving
+22074,2011-01-02,Seasonal naive,0.0,0.0,False,180,275,Validation,Slower-moving
+22074,2011-01-09,Seasonal naive,180.0,360.0,False,95,280,Validation,Slower-moving
+22074,2011-01-16,Seasonal naive,95.0,190.0,False,185,209,Validation,Slower-moving
+22074,2011-01-23,Seasonal naive,185.0,370.0,False,24,28,Validation,Slower-moving
+22074,2011-01-30,Seasonal naive,24.0,48.0,False,4,4,Validation,Slower-moving
+22074,2011-02-06,Seasonal naive,4.0,8.0,False,0,2,Validation,Slower-moving
+22123,2011-01-02,Seasonal naive,0.0,0.0,False,1,4,Validation,Slower-moving
+22123,2011-01-09,Seasonal naive,1.0,2.0,False,3,4,Validation,Slower-moving
+22123,2011-01-16,Seasonal naive,3.0,6.0,False,1,2,Validation,Slower-moving
+22123,2011-01-23,Seasonal naive,1.0,2.0,False,1,1,Validation,Slower-moving
+22123,2011-01-30,Seasonal naive,1.0,2.0,False,0,0,Validation,Slower-moving
+22123,2011-02-06,Seasonal naive,0.0,0.0,False,0,0,Validation,Slower-moving
+22700,2011-01-02,Seasonal naive,0.0,0.0,False,24,162,Validation,Slower-moving
+22700,2011-01-09,Seasonal naive,24.0,48.0,False,138,164,Validation,Slower-moving
+22700,2011-01-16,Seasonal naive,138.0,276.0,False,26,26,Validation,Slower-moving
+22700,2011-01-23,Seasonal naive,26.0,52.0,False,0,30,Validation,Slower-moving
+22700,2011-01-30,Seasonal naive,0.0,0.0,False,30,30,Validation,Slower-moving
+22700,2011-02-06,Seasonal naive,30.0,60.0,False,0,0,Validation,Slower-moving
+22783,2011-01-02,Seasonal naive,0.0,0.0,False,12,15,Validation,Slower-moving
+22783,2011-01-09,Seasonal naive,12.0,24.0,False,3,12,Validation,Slower-moving
+22783,2011-01-16,Seasonal naive,3.0,6.0,False,9,18,Validation,Slower-moving
+22783,2011-01-23,Seasonal naive,9.0,18.0,False,9,9,Validation,Slower-moving
+22783,2011-01-30,Seasonal naive,9.0,18.0,False,0,2,Validation,Slower-moving
+22783,2011-02-06,Seasonal naive,0.0,0.0,False,2,2,Validation,Slower-moving
+79302M,2011-01-02,Seasonal naive,0.0,0.0,False,0,6,Validation,Slower-moving
+79302M,2011-01-09,Seasonal naive,0.0,0.0,False,6,9,Validation,Slower-moving
+79302M,2011-01-16,Seasonal naive,6.0,12.0,False,3,3,Validation,Slower-moving
+79302M,2011-01-23,Seasonal naive,3.0,6.0,False,0,0,Validation,Slower-moving
+79302M,2011-01-30,Seasonal naive,0.0,0.0,False,0,0,Validation,Slower-moving
+79302M,2011-02-06,Seasonal naive,0.0,0.0,False,0,0,Validation,Slower-moving
+84819,2011-01-02,Seasonal naive,0.0,0.0,False,256,272,Validation,Slower-moving
+84819,2011-01-09,Seasonal naive,256.0,512.0,False,16,16,Validation,Slower-moving
+84819,2011-01-16,Seasonal naive,16.0,32.0,False,0,16,Validation,Slower-moving
+84819,2011-01-23,Seasonal naive,0.0,0.0,False,16,32,Validation,Slower-moving
+84819,2011-01-30,Seasonal naive,16.0,32.0,False,16,16,Validation,Slower-moving
+84819,2011-02-06,Seasonal naive,16.0,32.0,False,0,0,Validation,Slower-moving
+85183A,2011-01-02,Seasonal naive,0.0,0.0,False,0,48,Validation,Slower-moving
+85183A,2011-01-09,Seasonal naive,0.0,0.0,False,48,54,Validation,Slower-moving
+85183A,2011-01-16,Seasonal naive,48.0,96.0,False,6,6,Validation,Slower-moving
+85183A,2011-01-23,Seasonal naive,6.0,12.0,False,0,0,Validation,Slower-moving
+85183A,2011-01-30,Seasonal naive,0.0,0.0,False,0,0,Validation,Slower-moving
+85183A,2011-02-06,Seasonal naive,0.0,0.0,False,0,0,Validation,Slower-moving
+85203,2011-01-02,Seasonal naive,0.0,0.0,False,30,107,Validation,Slower-moving
+85203,2011-01-09,Seasonal naive,30.0,60.0,False,77,201,Validation,Slower-moving
+85203,2011-01-16,Seasonal naive,77.0,154.0,False,124,160,Validation,Slower-moving
+85203,2011-01-23,Seasonal naive,124.0,248.0,False,36,46,Validation,Slower-moving
+85203,2011-01-30,Seasonal naive,36.0,72.0,False,10,58,Validation,Slower-moving
+85203,2011-02-06,Seasonal naive,10.0,20.0,False,48,50,Validation,Slower-moving
+16011,2011-01-02,Weekday mean,32.5,65.0,False,0,167,Validation,Slower-moving
+16011,2011-01-09,Weekday mean,12.0,24.0,False,167,167,Validation,Slower-moving
+16011,2011-01-16,Weekday mean,41.75,83.5,False,0,24,Validation,Slower-moving
+16011,2011-01-23,Weekday mean,41.75,83.5,False,24,24,Validation,Slower-moving
+16011,2011-01-30,Weekday mean,47.75,95.5,False,0,96,Validation,Slower-moving
+16011,2011-02-06,Weekday mean,47.75,95.5,False,96,96,Validation,Slower-moving
+20653,2011-01-02,Weekday mean,0.5,1.0,False,10,15,Validation,Slower-moving
+20653,2011-01-09,Weekday mean,2.5,5.0,False,5,7,Validation,Slower-moving
+20653,2011-01-16,Weekday mean,3.75,7.5,False,2,2,Validation,Slower-moving
+20653,2011-01-23,Weekday mean,4.25,8.5,False,0,0,Validation,Slower-moving
+20653,2011-01-30,Weekday mean,4.25,8.5,False,0,1,Validation,Slower-moving
+20653,2011-02-06,Weekday mean,1.75,3.5,False,1,1,Validation,Slower-moving
+20857,2011-01-02,Weekday mean,4.25,8.5,False,15,15,Validation,Slower-moving
+20857,2011-01-09,Weekday mean,4.5,9.0,False,0,0,Validation,Slower-moving
+20857,2011-01-16,Weekday mean,3.75,7.5,False,0,0,Validation,Slower-moving
+20857,2011-01-23,Weekday mean,3.75,7.5,False,0,0,Validation,Slower-moving
+20857,2011-01-30,Weekday mean,3.75,7.5,False,0,1,Validation,Slower-moving
+20857,2011-02-06,Weekday mean,0.0,0.0,False,1,6,Validation,Slower-moving
+21873,2011-01-02,Weekday mean,71.0,142.0,False,149,167,Validation,Slower-moving
+21873,2011-01-09,Weekday mean,101.25,202.5,False,18,61,Validation,Slower-moving
+21873,2011-01-16,Weekday mean,42.0,84.0,False,43,46,Validation,Slower-moving
+21873,2011-01-23,Weekday mean,52.5,105.0,False,3,5,Validation,Slower-moving
+21873,2011-01-30,Weekday mean,53.25,106.5,False,2,20,Validation,Slower-moving
+21873,2011-02-06,Weekday mean,16.5,33.0,False,18,30,Validation,Slower-moving
+22074,2011-01-02,Weekday mean,76.0,152.0,False,180,275,Validation,Slower-moving
+22074,2011-01-09,Weekday mean,120.0,240.0,False,95,280,Validation,Slower-moving
+22074,2011-01-16,Weekday mean,77.5,155.0,False,185,209,Validation,Slower-moving
+22074,2011-01-23,Weekday mean,115.0,230.0,False,24,28,Validation,Slower-moving
+22074,2011-01-30,Weekday mean,121.0,242.0,False,4,4,Validation,Slower-moving
+22074,2011-02-06,Weekday mean,77.0,154.0,False,0,2,Validation,Slower-moving
+22123,2011-01-02,Weekday mean,3.25,6.5,False,1,4,Validation,Slower-moving
+22123,2011-01-09,Weekday mean,2.0,4.0,False,3,4,Validation,Slower-moving
+22123,2011-01-16,Weekday mean,2.0,4.0,False,1,2,Validation,Slower-moving
+22123,2011-01-23,Weekday mean,1.25,2.5,False,1,1,Validation,Slower-moving
+22123,2011-01-30,Weekday mean,1.5,3.0,False,0,0,Validation,Slower-moving
+22123,2011-02-06,Weekday mean,1.25,2.5,False,0,0,Validation,Slower-moving
+22700,2011-01-02,Weekday mean,40.75,81.5,False,24,162,Validation,Slower-moving
+22700,2011-01-09,Weekday mean,42.25,84.5,False,138,164,Validation,Slower-moving
+22700,2011-01-16,Weekday mean,40.75,81.5,False,26,26,Validation,Slower-moving
+22700,2011-01-23,Weekday mean,47.0,94.0,False,0,30,Validation,Slower-moving
+22700,2011-01-30,Weekday mean,47.0,94.0,False,30,30,Validation,Slower-moving
+22700,2011-02-06,Weekday mean,48.5,97.0,False,0,0,Validation,Slower-moving
+22783,2011-01-02,Weekday mean,9.25,18.5,False,12,15,Validation,Slower-moving
+22783,2011-01-09,Weekday mean,12.25,24.5,False,3,12,Validation,Slower-moving
+22783,2011-01-16,Weekday mean,4.75,9.5,False,9,18,Validation,Slower-moving
+22783,2011-01-23,Weekday mean,6.0,12.0,False,9,9,Validation,Slower-moving
+22783,2011-01-30,Weekday mean,8.25,16.5,False,0,2,Validation,Slower-moving
+22783,2011-02-06,Weekday mean,5.25,10.5,False,2,2,Validation,Slower-moving
+79302M,2011-01-02,Weekday mean,7.0,14.0,False,0,6,Validation,Slower-moving
+79302M,2011-01-09,Weekday mean,6.0,12.0,False,6,9,Validation,Slower-moving
+79302M,2011-01-16,Weekday mean,1.5,3.0,False,3,3,Validation,Slower-moving
+79302M,2011-01-23,Weekday mean,2.25,4.5,False,0,0,Validation,Slower-moving
+79302M,2011-01-30,Weekday mean,2.25,4.5,False,0,0,Validation,Slower-moving
+79302M,2011-02-06,Weekday mean,2.25,4.5,False,0,0,Validation,Slower-moving
+84819,2011-01-02,Weekday mean,53.0,106.0,False,256,272,Validation,Slower-moving
+84819,2011-01-09,Weekday mean,116.0,232.0,False,16,16,Validation,Slower-moving
+84819,2011-01-16,Weekday mean,68.0,136.0,False,0,16,Validation,Slower-moving
+84819,2011-01-23,Weekday mean,68.0,136.0,False,16,32,Validation,Slower-moving
+84819,2011-01-30,Weekday mean,72.0,144.0,False,16,16,Validation,Slower-moving
+84819,2011-02-06,Weekday mean,12.0,24.0,False,0,0,Validation,Slower-moving
+85183A,2011-01-02,Weekday mean,2.0,4.0,False,0,48,Validation,Slower-moving
+85183A,2011-01-09,Weekday mean,2.0,4.0,False,48,54,Validation,Slower-moving
+85183A,2011-01-16,Weekday mean,12.0,24.0,False,6,6,Validation,Slower-moving
+85183A,2011-01-23,Weekday mean,13.5,27.0,False,0,0,Validation,Slower-moving
+85183A,2011-01-30,Weekday mean,13.5,27.0,False,0,0,Validation,Slower-moving
+85183A,2011-02-06,Weekday mean,13.5,27.0,False,0,0,Validation,Slower-moving
+85203,2011-01-02,Weekday mean,5.0,10.0,False,30,107,Validation,Slower-moving
+85203,2011-01-09,Weekday mean,11.0,22.0,False,77,201,Validation,Slower-moving
+85203,2011-01-16,Weekday mean,29.75,59.5,False,124,160,Validation,Slower-moving
+85203,2011-01-23,Weekday mean,57.75,115.5,False,36,46,Validation,Slower-moving
+85203,2011-01-30,Weekday mean,66.75,133.5,False,10,58,Validation,Slower-moving
+85203,2011-02-06,Weekday mean,61.75,123.5,False,48,50,Validation,Slower-moving
+16011,2011-01-02,ARIMA,32.742456602894826,67.8321683743512,False,0,167,Validation,Slower-moving
+16011,2011-01-09,ARIMA,30.41944337633237,63.81342527273709,False,167,167,Validation,Slower-moving
+16011,2011-01-16,ARIMA,46.47084198736897,90.2827112827434,False,0,24,Validation,Slower-moving
+16011,2011-01-23,ARIMA,38.616859470721224,77.72216992859994,False,24,24,Validation,Slower-moving
+16011,2011-01-30,ARIMA,36.84341297599202,74.87238125997312,False,0,96,Validation,Slower-moving
+16011,2011-02-06,ARIMA,33.88386154222507,70.05540644602863,False,96,96,Validation,Slower-moving
+20653,2011-01-02,ARIMA,1.5408740666415828,3.3567066346947936,False,10,15,Validation,Slower-moving
+20653,2011-01-09,ARIMA,3.1045693990974024,5.504935902656206,False,5,7,Validation,Slower-moving
+20653,2011-01-16,ARIMA,2.4092583679650783,4.636352894122961,False,2,2,Validation,Slower-moving
+20653,2011-01-23,ARIMA,2.024633635270269,4.132119984300288,False,0,0,Validation,Slower-moving
+20653,2011-01-30,ARIMA,1.718955992388223,3.709394206692052,False,0,1,Validation,Slower-moving
+20653,2011-02-06,ARIMA,1.6465915513184182,3.5902280810096254,False,1,1,Validation,Slower-moving
+20857,2011-01-02,ARIMA,3.6410761631293207,7.298717695305995,False,15,15,Validation,Slower-moving
+20857,2011-01-09,ARIMA,3.8029154292974003,7.656270766334115,False,0,0,Validation,Slower-moving
+20857,2011-01-16,ARIMA,3.778915342291812,7.567382102035369,False,0,0,Validation,Slower-moving
+20857,2011-01-23,ARIMA,3.7151048341440713,7.440427985856746,False,0,0,Validation,Slower-moving
+20857,2011-01-30,ARIMA,3.653672346551273,7.318007925183062,False,0,1,Validation,Slower-moving
+20857,2011-02-06,ARIMA,3.5933486818969795,7.197749187420481,False,1,6,Validation,Slower-moving
+21873,2011-01-02,ARIMA,8.71990234725832,19.30762941422047,False,149,167,Validation,Slower-moving
+21873,2011-01-09,ARIMA,21.64098235326356,35.748276542235146,False,18,61,Validation,Slower-moving
+21873,2011-01-16,ARIMA,11.61254689008306,24.688215593529783,False,43,46,Validation,Slower-moving
+21873,2011-01-23,ARIMA,13.652503842303998,27.396248226212013,False,3,5,Validation,Slower-moving
+21873,2011-01-30,ARIMA,12.025778985882202,25.438526154513227,False,2,20,Validation,Slower-moving
+21873,2011-02-06,ARIMA,11.307613423457482,24.476018329963445,False,18,30,Validation,Slower-moving
+22074,2011-01-02,ARIMA,13.272822696166568,28.010283031956117,False,180,275,Validation,Slower-moving
+22074,2011-01-09,ARIMA,22.75353993031359,40.52344397851202,False,95,280,Validation,Slower-moving
+22074,2011-01-16,ARIMA,17.285072622827446,36.1517351648095,False,185,209,Validation,Slower-moving
+22074,2011-01-23,ARIMA,39.170409679796826,61.78056530800956,False,24,28,Validation,Slower-moving
+22074,2011-01-30,ARIMA,18.186620042815402,39.72022739533145,False,4,4,Validation,Slower-moving
+22074,2011-02-06,ARIMA,18.10783400500643,39.36451675720367,False,0,2,Validation,Slower-moving
+22123,2011-01-02,ARIMA,2.2600432154311263,4.53671650805345,False,1,4,Validation,Slower-moving
+22123,2011-01-09,ARIMA,2.276205810284688,4.50758196814125,False,3,4,Validation,Slower-moving
+22123,2011-01-16,ARIMA,2.2110419164577264,4.503717715256275,False,1,2,Validation,Slower-moving
+22123,2011-01-23,ARIMA,2.289472303737853,4.498073843447105,False,1,1,Validation,Slower-moving
+22123,2011-01-30,ARIMA,2.21536100937981,4.437500635613789,False,0,0,Validation,Slower-moving
+22123,2011-02-06,ARIMA,2.1915942252425338,4.3705559191587895,False,0,0,Validation,Slower-moving
+22700,2011-01-02,ARIMA,4.189809349347968,9.494035020529502,False,24,162,Validation,Slower-moving
+22700,2011-01-09,ARIMA,6.848365852989594,12.97119987414424,False,138,164,Validation,Slower-moving
+22700,2011-01-16,ARIMA,28.956576859716314,43.08975177244875,False,26,26,Validation,Slower-moving
+22700,2011-01-23,ARIMA,11.090525733079769,20.313141918896488,False,0,30,Validation,Slower-moving
+22700,2011-01-30,ARIMA,6.690127711151636,14.559294702155766,False,30,30,Validation,Slower-moving
+22700,2011-02-06,ARIMA,9.10064876700704,17.886390285258464,False,0,0,Validation,Slower-moving
+22783,2011-01-02,ARIMA,0.8743692727258351,1.9331041834276443,False,12,15,Validation,Slower-moving
+22783,2011-01-09,ARIMA,1.5494615505482534,2.8273129316066123,False,3,12,Validation,Slower-moving
+22783,2011-01-16,ARIMA,1.0532548678527236,2.323202812250039,False,9,18,Validation,Slower-moving
+22783,2011-01-23,ARIMA,2.187280329436216,3.6555638095463134,False,9,9,Validation,Slower-moving
+22783,2011-01-30,ARIMA,1.40635944447643,2.933235537143389,False,0,2,Validation,Slower-moving
+22783,2011-02-06,ARIMA,1.2352319538428387,2.7236154272585194,False,2,2,Validation,Slower-moving
+79302M,2011-01-02,ARIMA,5.811585549077798,11.753060261406672,False,0,6,Validation,Slower-moving
+79302M,2011-01-09,ARIMA,5.708329682431161,11.54705812706655,False,6,9,Validation,Slower-moving
+79302M,2011-01-16,ARIMA,5.71636740124399,11.55817109228862,False,3,3,Validation,Slower-moving
+79302M,2011-01-23,ARIMA,5.992486941646521,11.793740918780081,False,0,0,Validation,Slower-moving
+79302M,2011-01-30,ARIMA,5.573003254081549,11.27226924007487,False,0,0,Validation,Slower-moving
+79302M,2011-02-06,ARIMA,5.480329962711648,11.087433851259767,False,0,0,Validation,Slower-moving
+84819,2011-01-02,ARIMA,3.870228466964721,8.568412858265502,False,256,272,Validation,Slower-moving
+84819,2011-01-09,ARIMA,24.66238589558346,35.04772601810562,False,16,16,Validation,Slower-moving
+84819,2011-01-16,ARIMA,9.152340485784029,18.45151957304287,False,0,16,Validation,Slower-moving
+84819,2011-01-23,ARIMA,8.121355695070683,17.211315240067314,False,16,32,Validation,Slower-moving
+84819,2011-01-30,ARIMA,8.418022193361026,17.632572536229926,False,16,16,Validation,Slower-moving
+84819,2011-02-06,ARIMA,8.526122150912833,17.853062031038977,False,0,0,Validation,Slower-moving
+85183A,2011-01-02,ARIMA,14.513750389833302,28.54960564223827,False,0,48,Validation,Slower-moving
+85183A,2011-01-09,ARIMA,13.838048102986376,27.651147695439022,False,48,54,Validation,Slower-moving
+85183A,2011-01-16,ARIMA,13.910914098832148,28.111343957643157,False,6,6,Validation,Slower-moving
+85183A,2011-01-23,ARIMA,14.4619171126242,28.652411216623886,False,0,0,Validation,Slower-moving
+85183A,2011-01-30,ARIMA,14.481560853206046,28.488760266819746,False,0,0,Validation,Slower-moving
+85183A,2011-02-06,ARIMA,14.279557024634046,28.064637738047885,False,0,0,Validation,Slower-moving
+85203,2011-01-02,ARIMA,9.106251743139715,18.615983688561993,False,30,107,Validation,Slower-moving
+85203,2011-01-09,ARIMA,10.428622805637438,20.359963992168975,False,77,201,Validation,Slower-moving
+85203,2011-01-16,ARIMA,12.984916394067282,24.2060764264226,False,124,160,Validation,Slower-moving
+85203,2011-01-23,ARIMA,34.95688239841837,58.015551008361584,False,36,46,Validation,Slower-moving
+85203,2011-01-30,ARIMA,20.95169250493442,37.92797680861103,False,10,58,Validation,Slower-moving
+85203,2011-02-06,ARIMA,12.572514327925223,25.433418780172456,False,48,50,Validation,Slower-moving
+17003,2011-03-06,Seasonal naive,144.0,288.0,False,252,2448,March–April,Active
+17003,2011-03-13,Seasonal naive,252.0,504.0,False,2196,2244,March–April,Active
+17003,2011-03-20,Seasonal naive,2196.0,4392.0,False,48,817,March–April,Active
+17003,2011-03-27,Seasonal naive,48.0,96.0,False,769,915,March–April,Active
+17003,2011-04-03,Seasonal naive,769.0,1538.0,False,146,219,March–April,Active
+17003,2011-04-10,Seasonal naive,146.0,292.0,False,73,84,March–April,Active
+21212,2011-03-06,Seasonal naive,521.0,1042.0,False,526,1325,March–April,Active
+21212,2011-03-13,Seasonal naive,526.0,1052.0,False,799,1182,March–April,Active
+21212,2011-03-20,Seasonal naive,799.0,1598.0,False,383,880,March–April,Active
+21212,2011-03-27,Seasonal naive,383.0,766.0,False,497,1094,March–April,Active
+21212,2011-04-03,Seasonal naive,497.0,994.0,False,597,1149,March–April,Active
+21212,2011-04-10,Seasonal naive,597.0,1194.0,False,552,1901,March–April,Active
+22086,2011-03-06,Seasonal naive,45.0,90.0,False,1,1,March–April,Active
+22086,2011-03-13,Seasonal naive,1.0,2.0,False,0,42,March–April,Active
+22086,2011-03-20,Seasonal naive,0.0,0.0,False,42,45,March–April,Active
+22086,2011-03-27,Seasonal naive,42.0,84.0,False,3,12,March–April,Active
+22086,2011-04-03,Seasonal naive,3.0,6.0,False,9,9,March–April,Active
+22086,2011-04-10,Seasonal naive,9.0,18.0,False,0,1,March–April,Active
+22197,2011-03-06,Seasonal naive,298.0,596.0,False,731,1166,March–April,Active
+22197,2011-03-13,Seasonal naive,731.0,1462.0,False,435,660,March–April,Active
+22197,2011-03-20,Seasonal naive,435.0,870.0,False,225,1243,March–April,Active
+22197,2011-03-27,Seasonal naive,225.0,450.0,False,1018,1434,March–April,Active
+22197,2011-04-03,Seasonal naive,1018.0,2036.0,False,416,1164,March–April,Active
+22197,2011-04-10,Seasonal naive,416.0,832.0,False,748,968,March–April,Active
+22616,2011-03-06,Seasonal naive,122.0,244.0,False,1420,2876,March–April,Active
+22616,2011-03-13,Seasonal naive,1420.0,2840.0,False,1456,1566,March–April,Active
+22616,2011-03-20,Seasonal naive,1456.0,2912.0,False,110,1398,March–April,Active
+22616,2011-03-27,Seasonal naive,110.0,220.0,False,1288,1802,March–April,Active
+22616,2011-04-03,Seasonal naive,1288.0,2576.0,False,514,916,March–April,Active
+22616,2011-04-10,Seasonal naive,514.0,1028.0,False,402,495,March–April,Active
+22952,2011-03-06,Seasonal naive,1.0,2.0,False,0,0,March–April,Active
+22952,2011-03-13,Seasonal naive,0.0,0.0,False,0,24,March–April,Active
+22952,2011-03-20,Seasonal naive,0.0,0.0,False,24,24,March–April,Active
+22952,2011-03-27,Seasonal naive,24.0,48.0,False,0,1,March–April,Active
+22952,2011-04-03,Seasonal naive,0.0,0.0,False,1,1,March–April,Active
+22952,2011-04-10,Seasonal naive,1.0,2.0,False,0,0,March–April,Active
+84077,2011-03-06,Seasonal naive,1584.0,3168.0,False,1200,1680,March–April,Active
+84077,2011-03-13,Seasonal naive,1200.0,2400.0,False,480,624,March–April,Active
+84077,2011-03-20,Seasonal naive,480.0,960.0,False,144,3360,March–April,Active
+84077,2011-03-27,Seasonal naive,144.0,288.0,False,3216,3608,March–April,Active
+84077,2011-04-03,Seasonal naive,3216.0,6432.0,False,392,2744,March–April,Active
+84077,2011-04-10,Seasonal naive,392.0,784.0,False,2352,3703,March–April,Active
+84347,2011-03-06,Seasonal naive,3.0,6.0,False,2,7,March–April,Active
+84347,2011-03-13,Seasonal naive,2.0,4.0,False,5,5,March–April,Active
+84347,2011-03-20,Seasonal naive,5.0,10.0,False,0,3,March–April,Active
+84347,2011-03-27,Seasonal naive,0.0,0.0,False,3,3,March–April,Active
+84347,2011-04-03,Seasonal naive,3.0,6.0,False,0,0,March–April,Active
+84347,2011-04-10,Seasonal naive,0.0,0.0,False,0,6,March–April,Active
+84879,2011-03-06,Seasonal naive,181.0,362.0,False,610,1570,March–April,Active
+84879,2011-03-13,Seasonal naive,610.0,1220.0,False,960,1311,March–April,Active
+84879,2011-03-20,Seasonal naive,960.0,1920.0,False,351,752,March–April,Active
+84879,2011-03-27,Seasonal naive,351.0,702.0,False,401,1154,March–April,Active
+84879,2011-04-03,Seasonal naive,401.0,802.0,False,753,1568,March–April,Active
+84879,2011-04-10,Seasonal naive,753.0,1506.0,False,815,1355,March–April,Active
+84991,2011-03-06,Seasonal naive,134.0,268.0,False,334,848,March–April,Active
+84991,2011-03-13,Seasonal naive,334.0,668.0,False,514,681,March–April,Active
+84991,2011-03-20,Seasonal naive,514.0,1028.0,False,167,615,March–April,Active
+84991,2011-03-27,Seasonal naive,167.0,334.0,False,448,671,March–April,Active
+84991,2011-04-03,Seasonal naive,448.0,896.0,False,223,676,March–April,Active
+84991,2011-04-10,Seasonal naive,223.0,446.0,False,453,1635,March–April,Active
+85099B,2011-03-06,Seasonal naive,574.0,1148.0,False,698,2244,March–April,Active
+85099B,2011-03-13,Seasonal naive,698.0,1396.0,False,1546,2894,March–April,Active
+85099B,2011-03-20,Seasonal naive,1546.0,3092.0,False,1348,2341,March–April,Active
+85099B,2011-03-27,Seasonal naive,1348.0,2696.0,False,993,1718,March–April,Active
+85099B,2011-04-03,Seasonal naive,993.0,1986.0,False,725,1331,March–April,Active
+85099B,2011-04-10,Seasonal naive,725.0,1450.0,False,606,1125,March–April,Active
+85123A,2011-03-06,Seasonal naive,368.0,736.0,False,430,876,March–April,Active
+85123A,2011-03-13,Seasonal naive,430.0,860.0,False,446,799,March–April,Active
+85123A,2011-03-20,Seasonal naive,446.0,892.0,False,353,923,March–April,Active
+85123A,2011-03-27,Seasonal naive,353.0,706.0,False,570,944,March–April,Active
+85123A,2011-04-03,Seasonal naive,570.0,1140.0,False,374,842,March–April,Active
+85123A,2011-04-10,Seasonal naive,374.0,748.0,False,468,2890,March–April,Active
+17003,2011-03-06,Weekday mean,99.5,199.0,False,252,2448,March–April,Active
+17003,2011-03-13,Weekday mean,162.5,325.0,False,2196,2244,March–April,Active
+17003,2011-03-20,Weekday mean,648.0,1296.0,False,48,817,March–April,Active
+17003,2011-03-27,Weekday mean,660.0,1320.0,False,769,915,March–April,Active
+17003,2011-04-03,Weekday mean,816.25,1632.5,False,146,219,March–April,Active
+17003,2011-04-10,Weekday mean,789.75,1579.5,False,73,84,March–April,Active
+21212,2011-03-06,Weekday mean,426.0,852.0,False,526,1325,March–April,Active
+21212,2011-03-13,Weekday mean,482.75,965.5,False,799,1182,March–April,Active
+21212,2011-03-20,Weekday mean,599.0,1198.0,False,383,880,March–April,Active
+21212,2011-03-27,Weekday mean,557.25,1114.5,False,497,1094,March–April,Active
+21212,2011-04-03,Weekday mean,551.25,1102.5,False,597,1149,March–April,Active
+21212,2011-04-10,Weekday mean,569.0,1138.0,False,552,1901,March–April,Active
+22086,2011-03-06,Weekday mean,12.25,24.5,False,1,1,March–April,Active
+22086,2011-03-13,Weekday mean,12.5,25.0,False,0,42,March–April,Active
+22086,2011-03-20,Weekday mean,12.0,24.0,False,42,45,March–April,Active
+22086,2011-03-27,Weekday mean,22.0,44.0,False,3,12,March–April,Active
+22086,2011-04-03,Weekday mean,11.5,23.0,False,9,9,March–April,Active
+22086,2011-04-10,Weekday mean,13.5,27.0,False,0,1,March–April,Active
+22197,2011-03-06,Weekday mean,616.25,1232.5,False,731,1166,March–April,Active
+22197,2011-03-13,Weekday mean,742.25,1484.5,False,435,660,March–April,Active
+22197,2011-03-20,Weekday mean,591.0,1182.0,False,225,1243,March–April,Active
+22197,2011-03-27,Weekday mean,422.25,844.5,False,1018,1434,March–April,Active
+22197,2011-04-03,Weekday mean,602.25,1204.5,False,416,1164,March–April,Active
+22197,2011-04-10,Weekday mean,523.5,1047.0,False,748,968,March–April,Active
+22616,2011-03-06,Weekday mean,454.25,908.5,False,1420,2876,March–April,Active
+22616,2011-03-13,Weekday mean,668.5,1337.0,False,1456,1566,March–April,Active
+22616,2011-03-20,Weekday mean,779.0,1558.0,False,110,1398,March–April,Active
+22616,2011-03-27,Weekday mean,777.0,1554.0,False,1288,1802,March–April,Active
+22616,2011-04-03,Weekday mean,1068.5,2137.0,False,514,916,March–April,Active
+22616,2011-04-10,Weekday mean,842.0,1684.0,False,402,495,March–April,Active
+22952,2011-03-06,Weekday mean,0.75,1.5,False,0,0,March–April,Active
+22952,2011-03-13,Weekday mean,0.5,1.0,False,0,24,March–April,Active
+22952,2011-03-20,Weekday mean,0.5,1.0,False,24,24,March–April,Active
+22952,2011-03-27,Weekday mean,6.25,12.5,False,0,1,March–April,Active
+22952,2011-04-03,Weekday mean,6.0,12.0,False,1,1,March–April,Active
+22952,2011-04-10,Weekday mean,6.25,12.5,False,0,0,March–April,Active
+84077,2011-03-06,Weekday mean,578.25,1156.5,False,1200,1680,March–April,Active
+84077,2011-03-13,Weekday mean,866.25,1732.5,False,480,624,March–April,Active
+84077,2011-03-20,Weekday mean,880.25,1760.5,False,144,3360,March–April,Active
+84077,2011-03-27,Weekday mean,852.0,1704.0,False,3216,3608,March–April,Active
+84077,2011-04-03,Weekday mean,1260.0,2520.0,False,392,2744,March–April,Active
+84077,2011-04-10,Weekday mean,1058.0,2116.0,False,2352,3703,March–April,Active
+84347,2011-03-06,Weekday mean,6.25,12.5,False,2,7,March–April,Active
+84347,2011-03-13,Weekday mean,4.0,8.0,False,5,5,March–April,Active
+84347,2011-03-20,Weekday mean,4.0,8.0,False,0,3,March–April,Active
+84347,2011-03-27,Weekday mean,2.5,5.0,False,3,3,March–April,Active
+84347,2011-04-03,Weekday mean,2.5,5.0,False,0,0,March–April,Active
+84347,2011-04-10,Weekday mean,2.0,4.0,False,0,6,March–April,Active
+84879,2011-03-06,Weekday mean,308.25,616.5,False,610,1570,March–April,Active
+84879,2011-03-13,Weekday mean,420.75,841.5,False,960,1311,March–April,Active
+84879,2011-03-20,Weekday mean,519.75,1039.5,False,351,752,March–April,Active
+84879,2011-03-27,Weekday mean,525.5,1051.0,False,401,1154,March–April,Active
+84879,2011-04-03,Weekday mean,580.5,1161.0,False,753,1568,March–April,Active
+84879,2011-04-10,Weekday mean,616.25,1232.5,False,815,1355,March–April,Active
+84991,2011-03-06,Weekday mean,155.5,311.0,False,334,848,March–April,Active
+84991,2011-03-13,Weekday mean,218.25,436.5,False,514,681,March–April,Active
+84991,2011-03-20,Weekday mean,288.0,576.0,False,167,615,March–April,Active
+84991,2011-03-27,Weekday mean,287.25,574.5,False,448,671,March–April,Active
+84991,2011-04-03,Weekday mean,365.75,731.5,False,223,676,March–April,Active
+84991,2011-04-10,Weekday mean,338.0,676.0,False,453,1635,March–April,Active
+85099B,2011-03-06,Weekday mean,606.25,1212.5,False,698,2244,March–April,Active
+85099B,2011-03-13,Weekday mean,711.25,1422.5,False,1546,2894,March–April,Active
+85099B,2011-03-20,Weekday mean,854.5,1709.0,False,1348,2341,March–April,Active
+85099B,2011-03-27,Weekday mean,1041.5,2083.0,False,993,1718,March–April,Active
+85099B,2011-04-03,Weekday mean,1146.25,2292.5,False,725,1331,March–April,Active
+85099B,2011-04-10,Weekday mean,1153.0,2306.0,False,606,1125,March–April,Active
+85123A,2011-03-06,Weekday mean,381.25,762.5,False,430,876,March–April,Active
+85123A,2011-03-13,Weekday mean,363.0,726.0,False,446,799,March–April,Active
+85123A,2011-03-20,Weekday mean,392.75,785.5,False,353,923,March–April,Active
+85123A,2011-03-27,Weekday mean,399.25,798.5,False,570,944,March–April,Active
+85123A,2011-04-03,Weekday mean,449.75,899.5,False,374,842,March–April,Active
+85123A,2011-04-10,Weekday mean,435.75,871.5,False,468,2890,March–April,Active
+17003,2011-03-06,ARIMA,816.1678939606647,1629.9820282256724,False,252,2448,March–April,Active
+17003,2011-03-13,ARIMA,805.434771339186,1610.666386788378,False,2196,2244,March–April,Active
+17003,2011-03-20,ARIMA,826.0501953941449,1650.1738842462207,False,48,817,March–April,Active
+17003,2011-03-27,ARIMA,814.3410026650797,1626.8266633753678,False,769,915,March–April,Active
+17003,2011-04-03,ARIMA,814.0324464657168,1626.3733885089707,False,146,219,March–April,Active
+17003,2011-04-10,ARIMA,804.5832161685757,1607.3234708901837,False,73,84,March–April,Active
+21212,2011-03-06,ARIMA,831.641553272613,1663.5488899203165,False,526,1325,March–April,Active
+21212,2011-03-13,ARIMA,812.742899021363,1640.2100262495387,False,799,1182,March–April,Active
+21212,2011-03-20,ARIMA,836.840728984166,1663.9891342888466,False,383,880,March–April,Active
+21212,2011-03-27,ARIMA,806.537961030224,1627.115287664446,False,497,1094,March–April,Active
+21212,2011-04-03,ARIMA,802.7066223477275,1618.868348755528,False,597,1149,March–April,Active
+21212,2011-04-10,ARIMA,801.8763045710235,1615.1345632058442,False,552,1901,March–April,Active
+22086,2011-03-06,ARIMA,92.2172111690649,228.19373042924116,False,1,1,March–April,Active
+22086,2011-03-13,ARIMA,75.64970811651365,196.02948048912344,False,0,42,March–April,Active
+22086,2011-03-20,ARIMA,69.89019852991622,184.27216301832783,False,42,45,March–April,Active
+22086,2011-03-27,ARIMA,91.82848892853895,224.89818859925356,False,3,12,March–April,Active
+22086,2011-04-03,ARIMA,75.77381111065603,193.7871771882161,False,9,9,March–April,Active
+22086,2011-04-10,ARIMA,72.83460766320678,187.4548533348338,False,0,1,March–April,Active
+22197,2011-03-06,ARIMA,520.0342272801075,1044.5916795473483,False,731,1166,March–April,Active
+22197,2011-03-13,ARIMA,580.3912754132107,1157.5723792401695,False,435,660,March–April,Active
+22197,2011-03-20,ARIMA,533.6703040884805,1070.149455563748,False,225,1243,March–April,Active
+22197,2011-03-27,ARIMA,454.8385857151954,922.3696073406182,False,1018,1434,March–April,Active
+22197,2011-04-03,ARIMA,590.3019966945945,1176.0630082002533,False,416,1164,March–April,Active
+22197,2011-04-10,ARIMA,535.5867902637243,1073.6792690759064,False,748,968,March–April,Active
+22616,2011-03-06,ARIMA,285.8496324089495,570.6351426087666,False,1420,2876,March–April,Active
+22616,2011-03-13,ARIMA,532.5201745318174,1035.1135714403429,False,1456,1566,March–April,Active
+22616,2011-03-20,ARIMA,765.2364552794377,1488.419069372599,False,110,1398,March–April,Active
+22616,2011-03-27,ARIMA,565.3192011339302,1107.1342922516421,False,1288,1802,March–April,Active
+22616,2011-04-03,ARIMA,716.2813552656538,1404.741399271618,False,514,916,March–April,Active
+22616,2011-04-10,ARIMA,635.67984126607,1248.7811721898167,False,402,495,March–April,Active
+22952,2011-03-06,ARIMA,69.53568177398947,186.4407022203309,False,0,0,March–April,Active
+22952,2011-03-13,ARIMA,68.26341977791584,183.25887022203767,False,0,24,March–April,Active
+22952,2011-03-20,ARIMA,66.75221889240969,179.27189606737048,False,24,24,March–April,Active
+22952,2011-03-27,ARIMA,73.04369228230223,189.33193060120425,False,0,1,March–April,Active
+22952,2011-04-03,ARIMA,65.59247586345028,175.29053331383264,False,1,1,March–April,Active
+22952,2011-04-10,ARIMA,64.17908565592793,171.82976142968803,False,0,0,March–April,Active
+84077,2011-03-06,ARIMA,957.0061184762646,1912.2278781991895,False,1200,1680,March–April,Active
+84077,2011-03-13,ARIMA,959.5830329592982,1918.560083042296,False,480,624,March–April,Active
+84077,2011-03-20,ARIMA,953.1094051321446,1904.9975434153953,False,144,3360,March–April,Active
+84077,2011-03-27,ARIMA,941.7077750606952,1881.6895693625002,False,3216,3608,March–April,Active
+84077,2011-04-03,ARIMA,964.132530620946,1935.1417292190138,False,392,2744,March–April,Active
+84077,2011-04-10,ARIMA,964.3349754380847,1927.1848211689426,False,2352,3703,March–April,Active
+84347,2011-03-06,ARIMA,374.8862440419691,750.2055120975508,False,2,7,March–April,Active
+84347,2011-03-13,ARIMA,369.4090234292067,739.2569394759628,False,5,5,March–April,Active
+84347,2011-03-20,ARIMA,364.01721325504536,728.4787978677414,False,0,3,March–April,Active
+84347,2011-03-27,ARIMA,358.8067690433971,718.0619084654096,False,3,3,March–April,Active
+84347,2011-04-03,ARIMA,353.73983256740223,707.9324279017903,False,0,0,March–April,Active
+84347,2011-04-10,ARIMA,344.326662561402,689.0875708313662,False,0,6,March–April,Active
+84879,2011-03-06,ARIMA,704.5579667219224,1439.3261511764574,False,610,1570,March–April,Active
+84879,2011-03-13,ARIMA,698.8579753456207,1431.8814891868144,False,960,1311,March–April,Active
+84879,2011-03-20,ARIMA,713.8920726425034,1450.144374701399,False,351,752,March–April,Active
+84879,2011-03-27,ARIMA,681.3112622267644,1411.6202684413915,False,401,1154,March–April,Active
+84879,2011-04-03,ARIMA,672.8196624939758,1398.3740578130603,False,753,1568,March–April,Active
+84879,2011-04-10,ARIMA,695.494991256525,1421.6472181482998,False,815,1355,March–April,Active
+84991,2011-03-06,ARIMA,468.0154719962884,937.7150498796196,False,334,848,March–April,Active
+84991,2011-03-13,ARIMA,465.8071395550197,933.5097995902206,False,514,681,March–April,Active
+84991,2011-03-20,ARIMA,467.21934591415356,935.3603291529848,False,167,615,March–April,Active
+84991,2011-03-27,ARIMA,462.19801252213904,926.1979709076512,False,448,671,March–April,Active
+84991,2011-04-03,ARIMA,462.07371116737903,925.684179218006,False,223,676,March–April,Active
+84991,2011-04-10,ARIMA,459.170350653533,919.551278709015,False,453,1635,March–April,Active
+85099B,2011-03-06,ARIMA,785.5359467482579,1592.0881912532316,False,698,2244,March–April,Active
+85099B,2011-03-13,ARIMA,777.5306384707872,1581.5561503760107,False,1546,2894,March–April,Active
+85099B,2011-03-20,ARIMA,805.6356003173478,1618.861036471363,False,1348,2341,March–April,Active
+85099B,2011-03-27,ARIMA,799.8553756278604,1621.153617267099,False,993,1718,March–April,Active
+85099B,2011-04-03,ARIMA,802.6292184409706,1625.4761884381896,False,725,1331,March–April,Active
+85099B,2011-04-10,ARIMA,804.5894534612365,1626.1871766560264,False,606,1125,March–April,Active
+85123A,2011-03-06,ARIMA,977.091079180657,1958.2477343407184,False,430,876,March–April,Active
+85123A,2011-03-13,ARIMA,959.6699341586783,1932.8098856295826,False,446,799,March–April,Active
+85123A,2011-03-20,ARIMA,956.4219636200816,1922.2816748487332,False,353,923,March–April,Active
+85123A,2011-03-27,ARIMA,950.9038339583255,1908.4318371852655,False,570,944,March–April,Active
+85123A,2011-04-03,ARIMA,945.6221819404445,1897.836281450604,False,374,842,March–April,Active
+85123A,2011-04-10,ARIMA,937.5309524821929,1882.0790531791718,False,468,2890,March–April,Active
+16011,2011-03-06,Seasonal naive,0.0,0.0,False,0,0,March–April,Slower-moving
+16011,2011-03-13,Seasonal naive,0.0,0.0,False,0,3,March–April,Slower-moving
+16011,2011-03-20,Seasonal naive,0.0,0.0,False,3,123,March–April,Slower-moving
+16011,2011-03-27,Seasonal naive,3.0,6.0,False,120,288,March–April,Slower-moving
+16011,2011-04-03,Seasonal naive,120.0,240.0,False,168,193,March–April,Slower-moving
+16011,2011-04-10,Seasonal naive,168.0,336.0,False,25,25,March–April,Slower-moving
+20653,2011-03-06,Seasonal naive,0.0,0.0,False,0,2,March–April,Slower-moving
+20653,2011-03-13,Seasonal naive,0.0,0.0,False,2,2,March–April,Slower-moving
+20653,2011-03-20,Seasonal naive,2.0,4.0,False,0,0,March–April,Slower-moving
+20653,2011-03-27,Seasonal naive,0.0,0.0,False,0,0,March–April,Slower-moving
+20653,2011-04-03,Seasonal naive,0.0,0.0,False,0,0,March–April,Slower-moving
+20653,2011-04-10,Seasonal naive,0.0,0.0,False,0,1,March–April,Slower-moving
+20857,2011-03-06,Seasonal naive,0.0,0.0,False,0,0,March–April,Slower-moving
+20857,2011-03-13,Seasonal naive,0.0,0.0,False,0,0,March–April,Slower-moving
+20857,2011-03-20,Seasonal naive,0.0,0.0,False,0,0,March–April,Slower-moving
+20857,2011-03-27,Seasonal naive,0.0,0.0,False,0,0,March–April,Slower-moving
+20857,2011-04-03,Seasonal naive,0.0,0.0,False,0,0,March–April,Slower-moving
+20857,2011-04-10,Seasonal naive,0.0,0.0,False,0,0,March–April,Slower-moving
+21873,2011-03-06,Seasonal naive,73.0,146.0,False,12,12,March–April,Slower-moving
+21873,2011-03-13,Seasonal naive,12.0,24.0,False,0,1,March–April,Slower-moving
+21873,2011-03-20,Seasonal naive,0.0,0.0,False,1,3,March–April,Slower-moving
+21873,2011-03-27,Seasonal naive,1.0,2.0,False,2,8,March–April,Slower-moving
+21873,2011-04-03,Seasonal naive,2.0,4.0,False,6,12,March–April,Slower-moving
+21873,2011-04-10,Seasonal naive,6.0,12.0,False,6,9,March–April,Slower-moving
+22074,2011-03-06,Seasonal naive,0.0,0.0,False,6,36,March–April,Slower-moving
+22074,2011-03-13,Seasonal naive,6.0,12.0,False,30,31,March–April,Slower-moving
+22074,2011-03-20,Seasonal naive,30.0,60.0,False,1,5,March–April,Slower-moving
+22074,2011-03-27,Seasonal naive,1.0,2.0,False,4,5,March–April,Slower-moving
+22074,2011-04-03,Seasonal naive,4.0,8.0,False,1,15,March–April,Slower-moving
+22074,2011-04-10,Seasonal naive,1.0,2.0,False,14,15,March–April,Slower-moving
+22123,2011-03-06,Seasonal naive,0.0,0.0,False,0,3,March–April,Slower-moving
+22123,2011-03-13,Seasonal naive,0.0,0.0,False,3,9,March–April,Slower-moving
+22123,2011-03-20,Seasonal naive,3.0,6.0,False,6,30,March–April,Slower-moving
+22123,2011-03-27,Seasonal naive,6.0,12.0,False,24,25,March–April,Slower-moving
+22123,2011-04-03,Seasonal naive,24.0,48.0,False,1,1,March–April,Slower-moving
+22123,2011-04-10,Seasonal naive,1.0,2.0,False,0,1,March–April,Slower-moving
+22700,2011-03-06,Seasonal naive,0.0,0.0,False,0,0,March–April,Slower-moving
+22700,2011-03-13,Seasonal naive,0.0,0.0,False,0,5,March–April,Slower-moving
+22700,2011-03-20,Seasonal naive,0.0,0.0,False,5,8,March–April,Slower-moving
+22700,2011-03-27,Seasonal naive,5.0,10.0,False,3,10,March–April,Slower-moving
+22700,2011-04-03,Seasonal naive,3.0,6.0,False,7,14,March–April,Slower-moving
+22700,2011-04-10,Seasonal naive,7.0,14.0,False,7,7,March–April,Slower-moving
+22783,2011-03-06,Seasonal naive,4.0,8.0,False,0,1,March–April,Slower-moving
+22783,2011-03-13,Seasonal naive,0.0,0.0,False,1,1,March–April,Slower-moving
+22783,2011-03-20,Seasonal naive,1.0,2.0,False,0,0,March–April,Slower-moving
+22783,2011-03-27,Seasonal naive,0.0,0.0,False,0,0,March–April,Slower-moving
+22783,2011-04-03,Seasonal naive,0.0,0.0,False,0,0,March–April,Slower-moving
+22783,2011-04-10,Seasonal naive,0.0,0.0,False,0,0,March–April,Slower-moving
+79302M,2011-03-06,Seasonal naive,1.0,2.0,False,5,6,March–April,Slower-moving
+79302M,2011-03-13,Seasonal naive,5.0,10.0,False,1,21,March–April,Slower-moving
+79302M,2011-03-20,Seasonal naive,1.0,2.0,False,20,26,March–April,Slower-moving
+79302M,2011-03-27,Seasonal naive,20.0,40.0,False,6,6,March–April,Slower-moving
+79302M,2011-04-03,Seasonal naive,6.0,12.0,False,0,0,March–April,Slower-moving
+79302M,2011-04-10,Seasonal naive,0.0,0.0,False,0,6,March–April,Slower-moving
+84819,2011-03-06,Seasonal naive,0.0,0.0,False,3,3,March–April,Slower-moving
+84819,2011-03-13,Seasonal naive,3.0,6.0,False,0,3,March–April,Slower-moving
+84819,2011-03-20,Seasonal naive,0.0,0.0,False,3,3,March–April,Slower-moving
+84819,2011-03-27,Seasonal naive,3.0,6.0,False,0,0,March–April,Slower-moving
+84819,2011-04-03,Seasonal naive,0.0,0.0,False,0,0,March–April,Slower-moving
+84819,2011-04-10,Seasonal naive,0.0,0.0,False,0,0,March–April,Slower-moving
+85183A,2011-03-06,Seasonal naive,0.0,0.0,False,0,0,March–April,Slower-moving
+85183A,2011-03-13,Seasonal naive,0.0,0.0,False,0,0,March–April,Slower-moving
+85183A,2011-03-20,Seasonal naive,0.0,0.0,False,0,0,March–April,Slower-moving
+85183A,2011-03-27,Seasonal naive,0.0,0.0,False,0,0,March–April,Slower-moving
+85183A,2011-04-03,Seasonal naive,0.0,0.0,False,0,0,March–April,Slower-moving
+85183A,2011-04-10,Seasonal naive,0.0,0.0,False,0,97,March–April,Slower-moving
+85203,2011-03-06,Seasonal naive,55.0,110.0,False,29,32,March–April,Slower-moving
+85203,2011-03-13,Seasonal naive,29.0,58.0,False,3,25,March–April,Slower-moving
+85203,2011-03-20,Seasonal naive,3.0,6.0,False,22,56,March–April,Slower-moving
+85203,2011-03-27,Seasonal naive,22.0,44.0,False,34,49,March–April,Slower-moving
+85203,2011-04-03,Seasonal naive,34.0,68.0,False,15,133,March–April,Slower-moving
+85203,2011-04-10,Seasonal naive,15.0,30.0,False,118,127,March–April,Slower-moving
+16011,2011-03-06,Weekday mean,24.0,48.0,False,0,0,March–April,Slower-moving
+16011,2011-03-13,Weekday mean,0.0,0.0,False,0,3,March–April,Slower-moving
+16011,2011-03-20,Weekday mean,0.0,0.0,False,3,123,March–April,Slower-moving
+16011,2011-03-27,Weekday mean,0.75,1.5,False,120,288,March–April,Slower-moving
+16011,2011-04-03,Weekday mean,30.75,61.5,False,168,193,March–April,Slower-moving
+16011,2011-04-10,Weekday mean,72.75,145.5,False,25,25,March–April,Slower-moving
+20653,2011-03-06,Weekday mean,0.5,1.0,False,0,2,March–April,Slower-moving
+20653,2011-03-13,Weekday mean,0.25,0.5,False,2,2,March–April,Slower-moving
+20653,2011-03-20,Weekday mean,0.75,1.5,False,0,0,March–April,Slower-moving
+20653,2011-03-27,Weekday mean,0.5,1.0,False,0,0,March–April,Slower-moving
+20653,2011-04-03,Weekday mean,0.5,1.0,False,0,0,March–April,Slower-moving
+20653,2011-04-10,Weekday mean,0.5,1.0,False,0,1,March–April,Slower-moving
+20857,2011-03-06,Weekday mean,1.5,3.0,False,0,0,March–April,Slower-moving
+20857,2011-03-13,Weekday mean,1.25,2.5,False,0,0,March–April,Slower-moving
+20857,2011-03-20,Weekday mean,0.0,0.0,False,0,0,March–April,Slower-moving
+20857,2011-03-27,Weekday mean,0.0,0.0,False,0,0,March–April,Slower-moving
+20857,2011-04-03,Weekday mean,0.0,0.0,False,0,0,March–April,Slower-moving
+20857,2011-04-10,Weekday mean,0.0,0.0,False,0,0,March–April,Slower-moving
+21873,2011-03-06,Weekday mean,44.25,88.5,False,12,12,March–April,Slower-moving
+21873,2011-03-13,Weekday mean,42.75,85.5,False,0,1,March–April,Slower-moving
+21873,2011-03-20,Weekday mean,39.75,79.5,False,1,3,March–April,Slower-moving
+21873,2011-03-27,Weekday mean,21.5,43.0,False,2,8,March–April,Slower-moving
+21873,2011-04-03,Weekday mean,3.75,7.5,False,6,12,March–April,Slower-moving
+21873,2011-04-10,Weekday mean,2.25,4.5,False,6,9,March–April,Slower-moving
+22074,2011-03-06,Weekday mean,2.0,4.0,False,6,36,March–April,Slower-moving
+22074,2011-03-13,Weekday mean,3.5,7.0,False,30,31,March–April,Slower-moving
+22074,2011-03-20,Weekday mean,10.5,21.0,False,1,5,March–April,Slower-moving
+22074,2011-03-27,Weekday mean,9.25,18.5,False,4,5,March–April,Slower-moving
+22074,2011-04-03,Weekday mean,10.25,20.5,False,1,15,March–April,Slower-moving
+22074,2011-04-10,Weekday mean,9.0,18.0,False,14,15,March–April,Slower-moving
+22123,2011-03-06,Weekday mean,0.5,1.0,False,0,3,March–April,Slower-moving
+22123,2011-03-13,Weekday mean,0.5,1.0,False,3,9,March–April,Slower-moving
+22123,2011-03-20,Weekday mean,1.25,2.5,False,6,30,March–April,Slower-moving
+22123,2011-03-27,Weekday mean,2.25,4.5,False,24,25,March–April,Slower-moving
+22123,2011-04-03,Weekday mean,8.25,16.5,False,1,1,March–April,Slower-moving
+22123,2011-04-10,Weekday mean,8.5,17.0,False,0,1,March–April,Slower-moving
+22700,2011-03-06,Weekday mean,12.0,24.0,False,0,0,March–April,Slower-moving
+22700,2011-03-13,Weekday mean,12.0,24.0,False,0,5,March–April,Slower-moving
+22700,2011-03-20,Weekday mean,12.0,24.0,False,5,8,March–April,Slower-moving
+22700,2011-03-27,Weekday mean,1.25,2.5,False,3,10,March–April,Slower-moving
+22700,2011-04-03,Weekday mean,2.0,4.0,False,7,14,March–April,Slower-moving
+22700,2011-04-10,Weekday mean,3.75,7.5,False,7,7,March–April,Slower-moving
+22783,2011-03-06,Weekday mean,4.0,8.0,False,0,1,March–April,Slower-moving
+22783,2011-03-13,Weekday mean,3.5,7.0,False,1,1,March–April,Slower-moving
+22783,2011-03-20,Weekday mean,3.75,7.5,False,0,0,March–April,Slower-moving
+22783,2011-03-27,Weekday mean,1.25,2.5,False,0,0,March–April,Slower-moving
+22783,2011-04-03,Weekday mean,0.25,0.5,False,0,0,March–April,Slower-moving
+22783,2011-04-10,Weekday mean,0.25,0.5,False,0,0,March–April,Slower-moving
+79302M,2011-03-06,Weekday mean,1.75,3.5,False,5,6,March–April,Slower-moving
+79302M,2011-03-13,Weekday mean,3.0,6.0,False,1,21,March–April,Slower-moving
+79302M,2011-03-20,Weekday mean,3.25,6.5,False,20,26,March–April,Slower-moving
+79302M,2011-03-27,Weekday mean,6.75,13.5,False,6,6,March–April,Slower-moving
+79302M,2011-04-03,Weekday mean,8.0,16.0,False,0,0,March–April,Slower-moving
+79302M,2011-04-10,Weekday mean,6.75,13.5,False,0,6,March–April,Slower-moving
+84819,2011-03-06,Weekday mean,3.5,7.0,False,3,3,March–April,Slower-moving
+84819,2011-03-13,Weekday mean,4.25,8.5,False,0,3,March–April,Slower-moving
+84819,2011-03-20,Weekday mean,4.25,8.5,False,3,3,March–April,Slower-moving
+84819,2011-03-27,Weekday mean,1.5,3.0,False,0,0,March–April,Slower-moving
+84819,2011-04-03,Weekday mean,1.5,3.0,False,0,0,March–April,Slower-moving
+84819,2011-04-10,Weekday mean,0.75,1.5,False,0,0,March–April,Slower-moving
+85183A,2011-03-06,Weekday mean,0.0,0.0,False,0,0,March–April,Slower-moving
+85183A,2011-03-13,Weekday mean,0.0,0.0,False,0,0,March–April,Slower-moving
+85183A,2011-03-20,Weekday mean,0.0,0.0,False,0,0,March–April,Slower-moving
+85183A,2011-03-27,Weekday mean,0.0,0.0,False,0,0,March–April,Slower-moving
+85183A,2011-04-03,Weekday mean,0.0,0.0,False,0,0,March–April,Slower-moving
+85183A,2011-04-10,Weekday mean,0.0,0.0,False,0,97,March–April,Slower-moving
+85203,2011-03-06,Weekday mean,28.75,57.5,False,29,32,March–April,Slower-moving
+85203,2011-03-13,Weekday mean,24.0,48.0,False,3,25,March–April,Slower-moving
+85203,2011-03-20,Weekday mean,24.25,48.5,False,22,56,March–April,Slower-moving
+85203,2011-03-27,Weekday mean,27.25,54.5,False,34,49,March–April,Slower-moving
+85203,2011-04-03,Weekday mean,22.0,44.0,False,15,133,March–April,Slower-moving
+85203,2011-04-10,Weekday mean,18.5,37.0,False,118,127,March–April,Slower-moving
+16011,2011-03-06,ARIMA,32.02467121190122,66.88862997093591,False,0,0,March–April,Slower-moving
+16011,2011-03-13,ARIMA,30.72424096525291,64.51841487442941,False,0,3,March–April,Slower-moving
+16011,2011-03-20,ARIMA,29.53124218039876,62.27056717641506,False,3,123,March–April,Slower-moving
+16011,2011-03-27,ARIMA,28.80957726325823,60.77348505623646,False,120,288,March–April,Slower-moving
+16011,2011-04-03,ARIMA,42.154437328050484,82.12645119435798,False,168,193,March–April,Slower-moving
+16011,2011-04-10,ARIMA,48.01068703944647,91.61708823360216,False,25,25,March–April,Slower-moving
+20653,2011-03-06,ARIMA,1.5747898174397257,3.426228653327879,False,0,2,March–April,Slower-moving
+20653,2011-03-13,ARIMA,1.5249715629981588,3.339087097019603,False,2,2,March–April,Slower-moving
+20653,2011-03-20,ARIMA,1.8475448346704137,3.7657322811158283,False,0,0,March–April,Slower-moving
+20653,2011-03-27,ARIMA,1.5501535409279272,3.3533570305569196,False,0,0,March–April,Slower-moving
+20653,2011-04-03,ARIMA,1.4818242794439456,3.2432988573346324,False,0,0,March–April,Slower-moving
+20653,2011-04-10,ARIMA,1.4490374960502992,3.1803731028442885,False,0,1,March–April,Slower-moving
+20857,2011-03-06,ARIMA,3.4652433660763986,6.942002226763823,False,0,0,March–April,Slower-moving
+20857,2011-03-13,ARIMA,3.412873139620802,6.837713416100523,False,0,0,March–April,Slower-moving
+20857,2011-03-20,ARIMA,3.362457586663519,6.737297352475683,False,0,0,March–April,Slower-moving
+20857,2011-03-27,ARIMA,3.312435800150926,6.637766588806384,False,0,0,March–April,Slower-moving
+20857,2011-04-03,ARIMA,3.264259403949813,6.541875488389909,False,0,0,March–April,Slower-moving
+20857,2011-04-10,ARIMA,3.217299035047182,6.448447274714722,False,0,0,March–April,Slower-moving
+21873,2011-03-06,ARIMA,23.04407120330565,39.08626951057663,False,12,12,March–April,Slower-moving
+21873,2011-03-13,ARIMA,14.90154092702059,30.094518165415803,False,0,1,March–April,Slower-moving
+21873,2011-03-20,ARIMA,13.057372764454573,27.882764771442787,False,1,3,March–April,Slower-moving
+21873,2011-03-27,ARIMA,12.872269389192972,27.49120001210826,False,2,8,March–April,Slower-moving
+21873,2011-04-03,ARIMA,12.686779902189699,27.121604950371214,False,6,12,March–April,Slower-moving
+21873,2011-04-10,ARIMA,13.327896224633545,27.71158015927078,False,6,9,March–April,Slower-moving
+22074,2011-03-06,ARIMA,16.796836354436238,36.86414878480601,False,6,36,March–April,Slower-moving
+22074,2011-03-13,ARIMA,16.97463444417663,36.850770908300646,False,30,31,March–April,Slower-moving
+22074,2011-03-20,ARIMA,26.40454995143717,46.94862083954594,False,1,5,March–April,Slower-moving
+22074,2011-03-27,ARIMA,16.529128802754904,36.25853444670988,False,4,5,March–April,Slower-moving
+22074,2011-04-03,ARIMA,16.388238693522545,35.893933353457015,False,1,15,March–April,Slower-moving
+22074,2011-04-10,ARIMA,16.094953063696703,35.334509262846126,False,14,15,March–April,Slower-moving
+22123,2011-03-06,ARIMA,2.0675041880422307,4.157935167287166,False,0,3,March–April,Slower-moving
+22123,2011-03-13,ARIMA,2.0630106709836324,4.105330966702469,False,3,9,March–April,Slower-moving
+22123,2011-03-20,ARIMA,2.1040183604418274,4.143410372451489,False,6,30,March–April,Slower-moving
+22123,2011-03-27,ARIMA,2.0601628625393578,4.220415167529716,False,24,25,March–April,Slower-moving
+22123,2011-04-03,ARIMA,2.445160766536064,5.165986087304923,False,1,1,March–April,Slower-moving
+22123,2011-04-10,ARIMA,2.6585849000266517,4.927698685237402,False,0,1,March–April,Slower-moving
+22700,2011-03-06,ARIMA,7.675890772440063,16.25675386014825,False,0,0,March–April,Slower-moving
+22700,2011-03-13,ARIMA,6.972880162273087,15.281101927429424,False,0,5,March–April,Slower-moving
+22700,2011-03-20,ARIMA,6.806243642912761,14.973509614471265,False,5,8,March–April,Slower-moving
+22700,2011-03-27,ARIMA,7.4474657336748145,15.733624622413565,False,3,10,March–April,Slower-moving
+22700,2011-04-03,ARIMA,7.552660493732965,15.804777541650129,False,7,14,March–April,Slower-moving
+22700,2011-04-10,ARIMA,7.513371962662169,15.740921737102653,False,7,7,March–April,Slower-moving
+22783,2011-03-06,ARIMA,1.4714974337178741,3.1160962215947223,False,0,1,March–April,Slower-moving
+22783,2011-03-13,ARIMA,1.3435490160725845,2.951979979894393,False,1,1,March–April,Slower-moving
+22783,2011-03-20,ARIMA,1.50018885180183,3.117031577007973,False,0,0,March–April,Slower-moving
+22783,2011-03-27,ARIMA,1.3163302842051803,2.892337363726965,False,0,0,March–April,Slower-moving
+22783,2011-04-03,ARIMA,1.2944650055165767,2.847401064145179,False,0,0,March–April,Slower-moving
+22783,2011-04-10,ARIMA,1.274903019811439,2.8056095484447514,False,0,0,March–April,Slower-moving
+79302M,2011-03-06,ARIMA,5.252337933339531,10.625392612694984,False,5,6,March–April,Slower-moving
+79302M,2011-03-13,ARIMA,5.694391292840678,11.069159857239809,False,1,21,March–April,Slower-moving
+79302M,2011-03-20,ARIMA,5.184762889370005,10.48845775541131,False,20,26,March–April,Slower-moving
+79302M,2011-03-27,ARIMA,7.540901777960069,13.09054263399722,False,6,6,March–April,Slower-moving
+79302M,2011-04-03,ARIMA,5.430936737352182,10.954784540567475,False,0,0,March–April,Slower-moving
+79302M,2011-04-10,ARIMA,5.3317504085679355,10.776015664949377,False,0,6,March–April,Slower-moving
+84819,2011-03-06,ARIMA,8.021648192646056,16.980808940972274,False,3,3,March–April,Slower-moving
+84819,2011-03-13,ARIMA,8.006159844136635,16.881780593052465,False,0,3,March–April,Slower-moving
+84819,2011-03-20,ARIMA,7.813173936371374,16.55221100533134,False,3,3,March–April,Slower-moving
+84819,2011-03-27,ARIMA,7.756035490613638,16.413312302907034,False,0,0,March–April,Slower-moving
+84819,2011-04-03,ARIMA,7.6239511752726195,16.155559336036745,False,0,0,March–April,Slower-moving
+84819,2011-04-10,ARIMA,7.516003471324764,15.929849193093194,False,0,0,March–April,Slower-moving
+85183A,2011-03-06,ARIMA,13.348010295506354,26.28345678994807,False,0,0,March–April,Slower-moving
+85183A,2011-03-13,ARIMA,13.130075727839003,25.86759942088988,False,0,0,March–April,Slower-moving
+85183A,2011-03-20,ARIMA,12.915491021889151,25.458450827830788,False,0,0,March–April,Slower-moving
+85183A,2011-03-27,ARIMA,12.400315916987553,24.779894249474406,False,0,0,March–April,Slower-moving
+85183A,2011-04-03,ARIMA,12.222405742809364,24.42472744502176,False,0,0,March–April,Slower-moving
+85183A,2011-04-10,ARIMA,12.332589495750085,24.340659659325606,False,0,97,March–April,Slower-moving
+85203,2011-03-06,ARIMA,19.31704915615584,36.002951391499856,False,29,32,March–April,Slower-moving
+85203,2011-03-13,ARIMA,19.358824720432086,36.34840193622236,False,3,25,March–April,Slower-moving
+85203,2011-03-20,ARIMA,11.65705589654827,24.514493420749957,False,22,56,March–April,Slower-moving
+85203,2011-03-27,ARIMA,18.39757044566929,34.75897854395169,False,34,49,March–April,Slower-moving
+85203,2011-04-03,ARIMA,25.750928917261547,46.227476134178055,False,15,133,March–April,Slower-moving
+85203,2011-04-10,ARIMA,17.095261370504762,32.99174842062704,False,118,127,March–April,Slower-moving
+17003,2011-06-05,Seasonal naive,324.0,648.0,False,913,1750,June–July,Active
+17003,2011-06-12,Seasonal naive,913.0,1826.0,False,837,1701,June–July,Active
+17003,2011-06-19,Seasonal naive,837.0,1674.0,False,864,952,June–July,Active
+17003,2011-06-26,Seasonal naive,864.0,1728.0,False,88,406,June–July,Active
+17003,2011-07-03,Seasonal naive,88.0,176.0,False,318,1330,June–July,Active
+17003,2011-07-10,Seasonal naive,318.0,636.0,False,1012,1301,June–July,Active
+21212,2011-06-05,Seasonal naive,199.0,398.0,False,427,851,June–July,Active
+21212,2011-06-12,Seasonal naive,427.0,854.0,False,424,533,June–July,Active
+21212,2011-06-19,Seasonal naive,424.0,848.0,False,109,232,June–July,Active
+21212,2011-06-26,Seasonal naive,109.0,218.0,False,123,1198,June–July,Active
+21212,2011-07-03,Seasonal naive,123.0,246.0,False,1075,1280,June–July,Active
+21212,2011-07-10,Seasonal naive,1075.0,2150.0,False,205,516,June–July,Active
+22086,2011-06-05,Seasonal naive,0.0,0.0,False,2,3,June–July,Active
+22086,2011-06-12,Seasonal naive,2.0,4.0,False,1,7,June–July,Active
+22086,2011-06-19,Seasonal naive,1.0,2.0,False,6,371,June–July,Active
+22086,2011-06-26,Seasonal naive,6.0,12.0,False,365,383,June–July,Active
+22086,2011-07-03,Seasonal naive,365.0,730.0,False,18,28,June–July,Active
+22086,2011-07-10,Seasonal naive,18.0,36.0,False,10,24,June–July,Active
+22197,2011-06-05,Seasonal naive,492.0,984.0,False,374,782,June–July,Active
+22197,2011-06-12,Seasonal naive,374.0,748.0,False,408,741,June–July,Active
+22197,2011-06-19,Seasonal naive,408.0,816.0,False,333,727,June–July,Active
+22197,2011-06-26,Seasonal naive,333.0,666.0,False,394,1015,June–July,Active
+22197,2011-07-03,Seasonal naive,394.0,788.0,False,621,726,June–July,Active
+22197,2011-07-10,Seasonal naive,621.0,1242.0,False,105,714,June–July,Active
+22616,2011-06-05,Seasonal naive,80.0,160.0,False,46,1558,June–July,Active
+22616,2011-06-12,Seasonal naive,46.0,92.0,False,1512,1792,June–July,Active
+22616,2011-06-19,Seasonal naive,1512.0,3024.0,False,280,817,June–July,Active
+22616,2011-06-26,Seasonal naive,280.0,560.0,False,537,612,June–July,Active
+22616,2011-07-03,Seasonal naive,537.0,1074.0,False,75,153,June–July,Active
+22616,2011-07-10,Seasonal naive,75.0,150.0,False,78,1014,June–July,Active
+22952,2011-06-05,Seasonal naive,0.0,0.0,False,0,2,June–July,Active
+22952,2011-06-12,Seasonal naive,0.0,0.0,False,2,5,June–July,Active
+22952,2011-06-19,Seasonal naive,2.0,4.0,False,3,30,June–July,Active
+22952,2011-06-26,Seasonal naive,3.0,6.0,False,27,171,June–July,Active
+22952,2011-07-03,Seasonal naive,27.0,54.0,False,144,320,June–July,Active
+22952,2011-07-10,Seasonal naive,144.0,288.0,False,176,213,June–July,Active
+84077,2011-06-05,Seasonal naive,1349.0,2698.0,False,432,577,June–July,Active
+84077,2011-06-12,Seasonal naive,432.0,864.0,False,145,530,June–July,Active
+84077,2011-06-19,Seasonal naive,145.0,290.0,False,385,628,June–July,Active
+84077,2011-06-26,Seasonal naive,385.0,770.0,False,243,728,June–July,Active
+84077,2011-07-03,Seasonal naive,243.0,486.0,False,485,1541,June–July,Active
+84077,2011-07-10,Seasonal naive,485.0,970.0,False,1056,1686,June–July,Active
+84347,2011-06-05,Seasonal naive,1.0,2.0,False,0,2,June–July,Active
+84347,2011-06-12,Seasonal naive,0.0,0.0,False,2,3,June–July,Active
+84347,2011-06-19,Seasonal naive,2.0,4.0,False,1,4,June–July,Active
+84347,2011-06-26,Seasonal naive,1.0,2.0,False,3,123,June–July,Active
+84347,2011-07-03,Seasonal naive,3.0,6.0,False,120,120,June–July,Active
+84347,2011-07-10,Seasonal naive,120.0,240.0,False,0,1,June–July,Active
+84879,2011-06-05,Seasonal naive,328.0,656.0,False,292,562,June–July,Active
+84879,2011-06-12,Seasonal naive,292.0,584.0,False,270,532,June–July,Active
+84879,2011-06-19,Seasonal naive,270.0,540.0,False,262,538,June–July,Active
+84879,2011-06-26,Seasonal naive,262.0,524.0,False,276,720,June–July,Active
+84879,2011-07-03,Seasonal naive,276.0,552.0,False,444,806,June–July,Active
+84879,2011-07-10,Seasonal naive,444.0,888.0,False,362,873,June–July,Active
+84991,2011-06-05,Seasonal naive,56.0,112.0,False,90,250,June–July,Active
+84991,2011-06-12,Seasonal naive,90.0,180.0,False,160,254,June–July,Active
+84991,2011-06-19,Seasonal naive,160.0,320.0,False,94,159,June–July,Active
+84991,2011-06-26,Seasonal naive,94.0,188.0,False,65,686,June–July,Active
+84991,2011-07-03,Seasonal naive,65.0,130.0,False,621,706,June–July,Active
+84991,2011-07-10,Seasonal naive,621.0,1242.0,False,85,209,June–July,Active
+85099B,2011-06-05,Seasonal naive,261.0,522.0,False,773,1602,June–July,Active
+85099B,2011-06-12,Seasonal naive,773.0,1546.0,False,829,1620,June–July,Active
+85099B,2011-06-19,Seasonal naive,829.0,1658.0,False,791,1386,June–July,Active
+85099B,2011-06-26,Seasonal naive,791.0,1582.0,False,595,1919,June–July,Active
+85099B,2011-07-03,Seasonal naive,595.0,1190.0,False,1324,1735,June–July,Active
+85099B,2011-07-10,Seasonal naive,1324.0,2648.0,False,411,1123,June–July,Active
+85123A,2011-06-05,Seasonal naive,629.0,1258.0,False,352,743,June–July,Active
+85123A,2011-06-12,Seasonal naive,352.0,704.0,False,391,615,June–July,Active
+85123A,2011-06-19,Seasonal naive,391.0,782.0,False,224,476,June–July,Active
+85123A,2011-06-26,Seasonal naive,224.0,448.0,False,252,516,June–July,Active
+85123A,2011-07-03,Seasonal naive,252.0,504.0,False,264,1436,June–July,Active
+85123A,2011-07-10,Seasonal naive,264.0,528.0,False,1172,1869,June–July,Active
+17003,2011-06-05,Weekday mean,604.75,1209.5,False,913,1750,June–July,Active
+17003,2011-06-12,Weekday mean,705.5,1411.0,False,837,1701,June–July,Active
+17003,2011-06-19,Weekday mean,716.75,1433.5,False,864,952,June–July,Active
+17003,2011-06-26,Weekday mean,734.5,1469.0,False,88,406,June–July,Active
+17003,2011-07-03,Weekday mean,675.5,1351.0,False,318,1330,June–July,Active
+17003,2011-07-10,Weekday mean,526.75,1053.5,False,1012,1301,June–July,Active
+21212,2011-06-05,Weekday mean,340.75,681.5,False,427,851,June–July,Active
+21212,2011-06-12,Weekday mean,360.25,720.5,False,424,533,June–July,Active
+21212,2011-06-19,Weekday mean,334.5,669.0,False,109,232,June–July,Active
+21212,2011-06-26,Weekday mean,289.75,579.5,False,123,1198,June–July,Active
+21212,2011-07-03,Weekday mean,270.75,541.5,False,1075,1280,June–July,Active
+21212,2011-07-10,Weekday mean,432.75,865.5,False,205,516,June–July,Active
+22086,2011-06-05,Weekday mean,3.25,6.5,False,2,3,June–July,Active
+22086,2011-06-12,Weekday mean,0.5,1.0,False,1,7,June–July,Active
+22086,2011-06-19,Weekday mean,0.75,1.5,False,6,371,June–July,Active
+22086,2011-06-26,Weekday mean,2.25,4.5,False,365,383,June–July,Active
+22086,2011-07-03,Weekday mean,93.5,187.0,False,18,28,June–July,Active
+22086,2011-07-10,Weekday mean,97.5,195.0,False,10,24,June–July,Active
+22197,2011-06-05,Weekday mean,1659.75,3319.5,False,374,782,June–July,Active
+22197,2011-06-12,Weekday mean,1658.0,3316.0,False,408,741,June–July,Active
+22197,2011-06-19,Weekday mean,1453.0,2906.0,False,333,727,June–July,Active
+22197,2011-06-26,Weekday mean,401.75,803.5,False,394,1015,June–July,Active
+22197,2011-07-03,Weekday mean,377.25,754.5,False,621,726,June–July,Active
+22197,2011-07-10,Weekday mean,439.0,878.0,False,105,714,June–July,Active
+22616,2011-06-05,Weekday mean,341.5,683.0,False,46,1558,June–July,Active
+22616,2011-06-12,Weekday mean,320.5,641.0,False,1512,1792,June–July,Active
+22616,2011-06-19,Weekday mean,430.5,861.0,False,280,817,June–July,Active
+22616,2011-06-26,Weekday mean,479.5,959.0,False,537,612,June–July,Active
+22616,2011-07-03,Weekday mean,593.75,1187.5,False,75,153,June–July,Active
+22616,2011-07-10,Weekday mean,601.0,1202.0,False,78,1014,June–July,Active
+22952,2011-06-05,Weekday mean,0.25,0.5,False,0,2,June–July,Active
+22952,2011-06-12,Weekday mean,0.0,0.0,False,2,5,June–July,Active
+22952,2011-06-19,Weekday mean,0.5,1.0,False,3,30,June–July,Active
+22952,2011-06-26,Weekday mean,1.25,2.5,False,27,171,June–July,Active
+22952,2011-07-03,Weekday mean,8.0,16.0,False,144,320,June–July,Active
+22952,2011-07-10,Weekday mean,44.0,88.0,False,176,213,June–July,Active
+84077,2011-06-05,Weekday mean,865.25,1730.5,False,432,577,June–July,Active
+84077,2011-06-12,Weekday mean,805.25,1610.5,False,145,530,June–July,Active
+84077,2011-06-19,Weekday mean,601.5,1203.0,False,385,628,June–July,Active
+84077,2011-06-26,Weekday mean,577.75,1155.5,False,243,728,June–July,Active
+84077,2011-07-03,Weekday mean,301.25,602.5,False,485,1541,June–July,Active
+84077,2011-07-10,Weekday mean,314.5,629.0,False,1056,1686,June–July,Active
+84347,2011-06-05,Weekday mean,15.25,30.5,False,0,2,June–July,Active
+84347,2011-06-12,Weekday mean,3.25,6.5,False,2,3,June–July,Active
+84347,2011-06-19,Weekday mean,3.75,7.5,False,1,4,June–July,Active
+84347,2011-06-26,Weekday mean,1.0,2.0,False,3,123,June–July,Active
+84347,2011-07-03,Weekday mean,1.5,3.0,False,120,120,June–July,Active
+84347,2011-07-10,Weekday mean,31.5,63.0,False,0,1,June–July,Active
+84879,2011-06-05,Weekday mean,544.25,1088.5,False,292,562,June–July,Active
+84879,2011-06-12,Weekday mean,391.0,782.0,False,270,532,June–July,Active
+84879,2011-06-19,Weekday mean,317.75,635.5,False,262,538,June–July,Active
+84879,2011-06-26,Weekday mean,288.0,576.0,False,276,720,June–July,Active
+84879,2011-07-03,Weekday mean,275.0,550.0,False,444,806,June–July,Active
+84879,2011-07-10,Weekday mean,313.0,626.0,False,362,873,June–July,Active
+84991,2011-06-05,Weekday mean,153.75,307.5,False,90,250,June–July,Active
+84991,2011-06-12,Weekday mean,121.75,243.5,False,160,254,June–July,Active
+84991,2011-06-19,Weekday mean,109.75,219.5,False,94,159,June–July,Active
+84991,2011-06-26,Weekday mean,100.0,200.0,False,65,686,June–July,Active
+84991,2011-07-03,Weekday mean,102.25,204.5,False,621,706,June–July,Active
+84991,2011-07-10,Weekday mean,235.0,470.0,False,85,209,June–July,Active
+85099B,2011-06-05,Weekday mean,782.0,1564.0,False,773,1602,June–July,Active
+85099B,2011-06-12,Weekday mean,706.25,1412.5,False,829,1620,June–July,Active
+85099B,2011-06-19,Weekday mean,696.5,1393.0,False,791,1386,June–July,Active
+85099B,2011-06-26,Weekday mean,663.5,1327.0,False,595,1919,June–July,Active
+85099B,2011-07-03,Weekday mean,747.0,1494.0,False,1324,1735,June–July,Active
+85099B,2011-07-10,Weekday mean,884.75,1769.5,False,411,1123,June–July,Active
+85123A,2011-06-05,Weekday mean,816.75,1633.5,False,352,743,June–July,Active
+85123A,2011-06-12,Weekday mean,690.75,1381.5,False,391,615,June–July,Active
+85123A,2011-06-19,Weekday mean,598.0,1196.0,False,224,476,June–July,Active
+85123A,2011-06-26,Weekday mean,399.0,798.0,False,252,516,June–July,Active
+85123A,2011-07-03,Weekday mean,304.75,609.5,False,264,1436,June–July,Active
+85123A,2011-07-10,Weekday mean,282.75,565.5,False,1172,1869,June–July,Active
+17003,2011-06-05,ARIMA,758.8753047603774,1516.0829611263637,False,913,1750,June–July,Active
+17003,2011-06-12,ARIMA,760.5775745962468,1520.025467123324,False,837,1701,June–July,Active
+17003,2011-06-19,ARIMA,760.6096777007975,1521.3101390125912,False,864,952,June–July,Active
+17003,2011-06-26,ARIMA,763.9190456794477,1526.1210219047687,False,88,406,June–July,Active
+17003,2011-07-03,ARIMA,755.5738390010541,1509.4782243597508,False,318,1330,June–July,Active
+17003,2011-07-10,ARIMA,749.1675360116594,1497.7730508493523,False,1012,1301,June–July,Active
+21212,2011-06-05,ARIMA,777.3666945051165,1559.2156411432738,False,427,851,June–July,Active
+21212,2011-06-12,ARIMA,768.5028916076941,1546.1180692949604,False,424,533,June–July,Active
+21212,2011-06-19,ARIMA,763.225902250466,1536.7100593591606,False,109,232,June–July,Active
+21212,2011-06-26,ARIMA,752.5112573192162,1518.691541465902,False,123,1198,June–July,Active
+21212,2011-07-03,ARIMA,744.466705165343,1503.4080305574794,False,1075,1280,June–July,Active
+21212,2011-07-10,ARIMA,750.2836356746003,1513.3948680356468,False,205,516,June–July,Active
+22086,2011-06-05,ARIMA,57.33911276736356,152.54684806064398,False,2,3,June–July,Active
+22086,2011-06-12,ARIMA,57.42110456525953,152.17964829089956,False,1,7,June–July,Active
+22086,2011-06-19,ARIMA,56.224091108519964,149.22933654364923,False,6,371,June–July,Active
+22086,2011-06-26,ARIMA,58.424647854642295,152.78388739022188,False,365,383,June–July,Active
+22086,2011-07-03,ARIMA,222.53368472542178,463.70120149030384,False,18,28,June–July,Active
+22086,2011-07-10,ARIMA,108.41708060736192,247.22191275908847,False,10,24,June–July,Active
+22197,2011-06-05,ARIMA,617.195456680296,1234.6563568067254,False,374,782,June–July,Active
+22197,2011-06-12,ARIMA,888.1000006156007,1733.8192161158422,False,408,741,June–July,Active
+22197,2011-06-19,ARIMA,611.2298173830999,1223.5207790315203,False,333,727,June–July,Active
+22197,2011-06-26,ARIMA,600.9270255611884,1203.9576465174878,False,394,1015,June–July,Active
+22197,2011-07-03,ARIMA,603.8679553405374,1210.1890839674659,False,621,726,June–July,Active
+22197,2011-07-10,ARIMA,604.5480691102673,1210.492105052611,False,105,714,June–July,Active
+22616,2011-06-05,ARIMA,297.01190356845524,595.5971986244485,False,46,1558,June–July,Active
+22616,2011-06-12,ARIMA,249.09432525015785,504.8926471609203,False,1512,1792,June–July,Active
+22616,2011-06-19,ARIMA,484.48215921727206,953.0253164437664,False,280,817,June–July,Active
+22616,2011-06-26,ARIMA,430.0439339361894,849.8336049811647,False,537,612,June–July,Active
+22616,2011-07-03,ARIMA,431.79213870445244,853.4893672306719,False,75,153,June–July,Active
+22616,2011-07-10,ARIMA,358.8282902453413,713.9112572348528,False,78,1014,June–July,Active
+22952,2011-06-05,ARIMA,55.69402880392478,149.87475531408344,False,0,2,June–July,Active
+22952,2011-06-12,ARIMA,54.80673432542822,147.5095778748731,False,2,5,June–July,Active
+22952,2011-06-19,ARIMA,54.87889092129811,146.9242773688435,False,3,30,June–July,Active
+22952,2011-06-26,ARIMA,56.38555546229735,148.82372895608728,False,27,171,June–July,Active
+22952,2011-07-03,ARIMA,85.94380234705594,199.82293221286423,False,144,320,June–July,Active
+22952,2011-07-10,ARIMA,113.62630718473972,247.87353754480034,False,176,213,June–July,Active
+84077,2011-06-05,ARIMA,1001.5802635005534,2002.775812197769,False,432,577,June–July,Active
+84077,2011-06-12,ARIMA,995.1536901247761,1989.1944360288066,False,145,530,June–July,Active
+84077,2011-06-19,ARIMA,984.5358890145797,1968.4273688610374,False,385,628,June–July,Active
+84077,2011-06-26,ARIMA,976.9509736709308,1952.994848120727,False,243,728,June–July,Active
+84077,2011-07-03,ARIMA,967.9618121515193,1935.1073417740727,False,485,1541,June–July,Active
+84077,2011-07-10,ARIMA,962.1535632246078,1923.5322702048852,False,1056,1686,June–July,Active
+84347,2011-06-05,ARIMA,314.6936842947774,629.8645313694522,False,0,2,June–July,Active
+84347,2011-06-12,ARIMA,310.7412530353752,621.9613110946102,False,2,3,June–July,Active
+84347,2011-06-19,ARIMA,306.9589215457572,614.3980280078734,False,1,4,June–July,Active
+84347,2011-06-26,ARIMA,303.23913041504596,606.9615702714165,False,3,123,June–July,Active
+84347,2011-07-03,ARIMA,299.6375540934648,599.7565911164334,False,120,120,June–July,Active
+84347,2011-07-10,ARIMA,291.6525358228901,583.721509684818,False,0,1,June–July,Active
+84879,2011-06-05,ARIMA,709.3251297579947,1416.7625800545734,False,292,562,June–July,Active
+84879,2011-06-12,ARIMA,654.637933712142,1356.2525187550614,False,270,532,June–July,Active
+84879,2011-06-19,ARIMA,667.7417733544553,1364.2964117397432,False,262,538,June–July,Active
+84879,2011-06-26,ARIMA,617.3196162213449,1288.2838692383104,False,276,720,June–July,Active
+84879,2011-07-03,ARIMA,612.8426608672913,1279.2349953551422,False,444,806,June–July,Active
+84879,2011-07-10,ARIMA,619.8375194695974,1283.4941195030624,False,362,873,June–July,Active
+84991,2011-06-05,ARIMA,447.23459527137436,895.2132546380634,False,90,250,June–July,Active
+84991,2011-06-12,ARIMA,442.69819616664853,886.4347835779175,False,160,254,June–July,Active
+84991,2011-06-19,ARIMA,438.7750578835898,879.1633434579709,False,94,159,June–July,Active
+84991,2011-06-26,ARIMA,434.653852313395,871.0564657902979,False,65,686,June–July,Active
+84991,2011-07-03,ARIMA,430.2336284678514,862.4706394070005,False,621,706,June–July,Active
+84991,2011-07-10,ARIMA,432.5039323257776,866.4084690172454,False,85,209,June–July,Active
+85099B,2011-06-05,ARIMA,785.9039790893353,1586.8152145317183,False,773,1602,June–July,Active
+85099B,2011-06-12,ARIMA,800.7237799886302,1601.294380169844,False,829,1620,June–July,Active
+85099B,2011-06-19,ARIMA,804.373920867447,1605.4343828323856,False,791,1386,June–July,Active
+85099B,2011-06-26,ARIMA,784.3461426067275,1584.7410724162576,False,595,1919,June–July,Active
+85099B,2011-07-03,ARIMA,776.461087881036,1574.0394136699142,False,1324,1735,June–July,Active
+85099B,2011-07-10,ARIMA,782.8225382961153,1586.296297774541,False,411,1123,June–July,Active
+85123A,2011-06-05,ARIMA,936.5773846219872,1879.4940802012745,False,352,743,June–July,Active
+85123A,2011-06-12,ARIMA,928.1832116548549,1864.0299976578783,False,391,615,June–July,Active
+85123A,2011-06-19,ARIMA,930.4004188027045,1859.9586438850636,False,224,476,June–July,Active
+85123A,2011-06-26,ARIMA,913.0851509472957,1834.3021985199798,False,252,516,June–July,Active
+85123A,2011-07-03,ARIMA,904.0703704190216,1817.6588349697445,False,264,1436,June–July,Active
+85123A,2011-07-10,ARIMA,896.7203217138742,1803.0342546164602,False,1172,1869,June–July,Active
+16011,2011-06-05,Seasonal naive,50.0,100.0,False,0,0,June–July,Slower-moving
+16011,2011-06-12,Seasonal naive,0.0,0.0,False,0,4,June–July,Slower-moving
+16011,2011-06-19,Seasonal naive,0.0,0.0,False,4,4,June–July,Slower-moving
+16011,2011-06-26,Seasonal naive,4.0,8.0,False,0,0,June–July,Slower-moving
+16011,2011-07-03,Seasonal naive,0.0,0.0,False,0,36,June–July,Slower-moving
+16011,2011-07-10,Seasonal naive,0.0,0.0,False,36,36,June–July,Slower-moving
+20653,2011-06-05,Seasonal naive,0.0,0.0,False,0,6,June–July,Slower-moving
+20653,2011-06-12,Seasonal naive,0.0,0.0,False,6,7,June–July,Slower-moving
+20653,2011-06-19,Seasonal naive,6.0,12.0,False,1,8,June–July,Slower-moving
+20653,2011-06-26,Seasonal naive,1.0,2.0,False,7,7,June–July,Slower-moving
+20653,2011-07-03,Seasonal naive,7.0,14.0,False,0,4,June–July,Slower-moving
+20653,2011-07-10,Seasonal naive,0.0,0.0,False,4,5,June–July,Slower-moving
+20857,2011-06-05,Seasonal naive,0.0,0.0,False,0,0,June–July,Slower-moving
+20857,2011-06-12,Seasonal naive,0.0,0.0,False,0,0,June–July,Slower-moving
+20857,2011-06-19,Seasonal naive,0.0,0.0,False,0,0,June–July,Slower-moving
+20857,2011-06-26,Seasonal naive,0.0,0.0,False,0,0,June–July,Slower-moving
+20857,2011-07-03,Seasonal naive,0.0,0.0,False,0,0,June–July,Slower-moving
+20857,2011-07-10,Seasonal naive,0.0,0.0,False,0,0,June–July,Slower-moving
+21873,2011-06-05,Seasonal naive,12.0,24.0,False,24,25,June–July,Slower-moving
+21873,2011-06-12,Seasonal naive,24.0,48.0,False,1,1,June–July,Slower-moving
+21873,2011-06-19,Seasonal naive,1.0,2.0,False,0,0,June–July,Slower-moving
+21873,2011-06-26,Seasonal naive,0.0,0.0,False,0,5,June–July,Slower-moving
+21873,2011-07-03,Seasonal naive,0.0,0.0,False,5,8,June–July,Slower-moving
+21873,2011-07-10,Seasonal naive,5.0,10.0,False,3,3,June–July,Slower-moving
+22074,2011-06-05,Seasonal naive,0.0,0.0,False,1,1,June–July,Slower-moving
+22074,2011-06-12,Seasonal naive,1.0,2.0,False,0,1,June–July,Slower-moving
+22074,2011-06-19,Seasonal naive,0.0,0.0,False,1,1,June–July,Slower-moving
+22074,2011-06-26,Seasonal naive,1.0,2.0,False,0,0,June–July,Slower-moving
+22074,2011-07-03,Seasonal naive,0.0,0.0,False,0,1,June–July,Slower-moving
+22074,2011-07-10,Seasonal naive,0.0,0.0,False,1,1,June–July,Slower-moving
+22123,2011-06-05,Seasonal naive,0.0,0.0,False,2,15,June–July,Slower-moving
+22123,2011-06-12,Seasonal naive,2.0,4.0,False,13,16,June–July,Slower-moving
+22123,2011-06-19,Seasonal naive,13.0,26.0,False,3,6,June–July,Slower-moving
+22123,2011-06-26,Seasonal naive,3.0,6.0,False,3,40,June–July,Slower-moving
+22123,2011-07-03,Seasonal naive,3.0,6.0,False,37,37,June–July,Slower-moving
+22123,2011-07-10,Seasonal naive,37.0,74.0,False,0,3,June–July,Slower-moving
+22700,2011-06-05,Seasonal naive,1.0,2.0,False,3,3,June–July,Slower-moving
+22700,2011-06-12,Seasonal naive,3.0,6.0,False,0,0,June–July,Slower-moving
+22700,2011-06-19,Seasonal naive,0.0,0.0,False,0,2,June–July,Slower-moving
+22700,2011-06-26,Seasonal naive,0.0,0.0,False,2,2,June–July,Slower-moving
+22700,2011-07-03,Seasonal naive,2.0,4.0,False,0,1,June–July,Slower-moving
+22700,2011-07-10,Seasonal naive,0.0,0.0,False,1,1,June–July,Slower-moving
+22783,2011-06-05,Seasonal naive,1.0,2.0,False,74,274,June–July,Slower-moving
+22783,2011-06-12,Seasonal naive,74.0,148.0,False,200,200,June–July,Slower-moving
+22783,2011-06-19,Seasonal naive,200.0,400.0,False,0,0,June–July,Slower-moving
+22783,2011-06-26,Seasonal naive,0.0,0.0,False,0,0,June–July,Slower-moving
+22783,2011-07-03,Seasonal naive,0.0,0.0,False,0,0,June–July,Slower-moving
+22783,2011-07-10,Seasonal naive,0.0,0.0,False,0,0,June–July,Slower-moving
+79302M,2011-06-05,Seasonal naive,0.0,0.0,False,1,1,June–July,Slower-moving
+79302M,2011-06-12,Seasonal naive,1.0,2.0,False,0,2,June–July,Slower-moving
+79302M,2011-06-19,Seasonal naive,0.0,0.0,False,2,2,June–July,Slower-moving
+79302M,2011-06-26,Seasonal naive,2.0,4.0,False,0,0,June–July,Slower-moving
+79302M,2011-07-03,Seasonal naive,0.0,0.0,False,0,2,June–July,Slower-moving
+79302M,2011-07-10,Seasonal naive,0.0,0.0,False,2,14,June–July,Slower-moving
+84819,2011-06-05,Seasonal naive,0.0,0.0,False,0,0,June–July,Slower-moving
+84819,2011-06-12,Seasonal naive,0.0,0.0,False,0,3,June–July,Slower-moving
+84819,2011-06-19,Seasonal naive,0.0,0.0,False,3,3,June–July,Slower-moving
+84819,2011-06-26,Seasonal naive,3.0,6.0,False,0,0,June–July,Slower-moving
+84819,2011-07-03,Seasonal naive,0.0,0.0,False,0,3,June–July,Slower-moving
+84819,2011-07-10,Seasonal naive,0.0,0.0,False,3,3,June–July,Slower-moving
+85183A,2011-06-05,Seasonal naive,10.0,20.0,False,4,33,June–July,Slower-moving
+85183A,2011-06-12,Seasonal naive,4.0,8.0,False,29,42,June–July,Slower-moving
+85183A,2011-06-19,Seasonal naive,29.0,58.0,False,13,24,June–July,Slower-moving
+85183A,2011-06-26,Seasonal naive,13.0,26.0,False,11,23,June–July,Slower-moving
+85183A,2011-07-03,Seasonal naive,11.0,22.0,False,12,42,June–July,Slower-moving
+85183A,2011-07-10,Seasonal naive,12.0,24.0,False,30,44,June–July,Slower-moving
+85203,2011-06-05,Seasonal naive,1.0,2.0,False,5,5,June–July,Slower-moving
+85203,2011-06-12,Seasonal naive,5.0,10.0,False,0,1,June–July,Slower-moving
+85203,2011-06-19,Seasonal naive,0.0,0.0,False,1,2,June–July,Slower-moving
+85203,2011-06-26,Seasonal naive,1.0,2.0,False,1,7,June–July,Slower-moving
+85203,2011-07-03,Seasonal naive,1.0,2.0,False,6,8,June–July,Slower-moving
+85203,2011-07-10,Seasonal naive,6.0,12.0,False,2,17,June–July,Slower-moving
+16011,2011-06-05,Weekday mean,22.5,45.0,False,0,0,June–July,Slower-moving
+16011,2011-06-12,Weekday mean,22.5,45.0,False,0,4,June–July,Slower-moving
+16011,2011-06-19,Weekday mean,22.5,45.0,False,4,4,June–July,Slower-moving
+16011,2011-06-26,Weekday mean,13.5,27.0,False,0,0,June–July,Slower-moving
+16011,2011-07-03,Weekday mean,1.0,2.0,False,0,36,June–July,Slower-moving
+16011,2011-07-10,Weekday mean,1.0,2.0,False,36,36,June–July,Slower-moving
+20653,2011-06-05,Weekday mean,0.25,0.5,False,0,6,June–July,Slower-moving
+20653,2011-06-12,Weekday mean,0.25,0.5,False,6,7,June–July,Slower-moving
+20653,2011-06-19,Weekday mean,1.75,3.5,False,1,8,June–July,Slower-moving
+20653,2011-06-26,Weekday mean,1.75,3.5,False,7,7,June–July,Slower-moving
+20653,2011-07-03,Weekday mean,3.5,7.0,False,0,4,June–July,Slower-moving
+20653,2011-07-10,Weekday mean,3.5,7.0,False,4,5,June–July,Slower-moving
+20857,2011-06-05,Weekday mean,0.0,0.0,False,0,0,June–July,Slower-moving
+20857,2011-06-12,Weekday mean,0.0,0.0,False,0,0,June–July,Slower-moving
+20857,2011-06-19,Weekday mean,0.0,0.0,False,0,0,June–July,Slower-moving
+20857,2011-06-26,Weekday mean,0.0,0.0,False,0,0,June–July,Slower-moving
+20857,2011-07-03,Weekday mean,0.0,0.0,False,0,0,June–July,Slower-moving
+20857,2011-07-10,Weekday mean,0.0,0.0,False,0,0,June–July,Slower-moving
+21873,2011-06-05,Weekday mean,4.0,8.0,False,24,25,June–July,Slower-moving
+21873,2011-06-12,Weekday mean,9.5,19.0,False,1,1,June–July,Slower-moving
+21873,2011-06-19,Weekday mean,9.25,18.5,False,0,0,June–July,Slower-moving
+21873,2011-06-26,Weekday mean,9.25,18.5,False,0,5,June–July,Slower-moving
+21873,2011-07-03,Weekday mean,6.25,12.5,False,5,8,June–July,Slower-moving
+21873,2011-07-10,Weekday mean,1.5,3.0,False,3,3,June–July,Slower-moving
+22074,2011-06-05,Weekday mean,1.75,3.5,False,1,1,June–July,Slower-moving
+22074,2011-06-12,Weekday mean,1.5,3.0,False,0,1,June–July,Slower-moving
+22074,2011-06-19,Weekday mean,1.0,2.0,False,1,1,June–July,Slower-moving
+22074,2011-06-26,Weekday mean,0.5,1.0,False,0,0,June–July,Slower-moving
+22074,2011-07-03,Weekday mean,0.5,1.0,False,0,1,June–July,Slower-moving
+22074,2011-07-10,Weekday mean,0.25,0.5,False,1,1,June–July,Slower-moving
+22123,2011-06-05,Weekday mean,4.5,9.0,False,2,15,June–July,Slower-moving
+22123,2011-06-12,Weekday mean,4.75,9.5,False,13,16,June–July,Slower-moving
+22123,2011-06-19,Weekday mean,7.5,15.0,False,3,6,June–July,Slower-moving
+22123,2011-06-26,Weekday mean,4.5,9.0,False,3,40,June–July,Slower-moving
+22123,2011-07-03,Weekday mean,5.25,10.5,False,37,37,June–July,Slower-moving
+22123,2011-07-10,Weekday mean,14.0,28.0,False,0,3,June–July,Slower-moving
+22700,2011-06-05,Weekday mean,158.25,316.5,False,3,3,June–July,Slower-moving
+22700,2011-06-12,Weekday mean,157.25,314.5,False,0,0,June–July,Slower-moving
+22700,2011-06-19,Weekday mean,139.25,278.5,False,0,2,June–July,Slower-moving
+22700,2011-06-26,Weekday mean,1.0,2.0,False,2,2,June–July,Slower-moving
+22700,2011-07-03,Weekday mean,1.25,2.5,False,0,1,June–July,Slower-moving
+22700,2011-07-10,Weekday mean,0.5,1.0,False,1,1,June–July,Slower-moving
+22783,2011-06-05,Weekday mean,20.25,40.5,False,74,274,June–July,Slower-moving
+22783,2011-06-12,Weekday mean,38.75,77.5,False,200,200,June–July,Slower-moving
+22783,2011-06-19,Weekday mean,68.75,137.5,False,0,0,June–July,Slower-moving
+22783,2011-06-26,Weekday mean,68.75,137.5,False,0,0,June–July,Slower-moving
+22783,2011-07-03,Weekday mean,68.5,137.0,False,0,0,June–July,Slower-moving
+22783,2011-07-10,Weekday mean,50.0,100.0,False,0,0,June–July,Slower-moving
+79302M,2011-06-05,Weekday mean,0.0,0.0,False,1,1,June–July,Slower-moving
+79302M,2011-06-12,Weekday mean,0.25,0.5,False,0,2,June–July,Slower-moving
+79302M,2011-06-19,Weekday mean,0.25,0.5,False,2,2,June–July,Slower-moving
+79302M,2011-06-26,Weekday mean,0.75,1.5,False,0,0,June–July,Slower-moving
+79302M,2011-07-03,Weekday mean,0.75,1.5,False,0,2,June–July,Slower-moving
+79302M,2011-07-10,Weekday mean,0.5,1.0,False,2,14,June–July,Slower-moving
+84819,2011-06-05,Weekday mean,1.5,3.0,False,0,0,June–July,Slower-moving
+84819,2011-06-12,Weekday mean,1.5,3.0,False,0,3,June–July,Slower-moving
+84819,2011-06-19,Weekday mean,0.75,1.5,False,3,3,June–July,Slower-moving
+84819,2011-06-26,Weekday mean,0.75,1.5,False,0,0,June–July,Slower-moving
+84819,2011-07-03,Weekday mean,0.75,1.5,False,0,3,June–July,Slower-moving
+84819,2011-07-10,Weekday mean,0.75,1.5,False,3,3,June–July,Slower-moving
+85183A,2011-06-05,Weekday mean,10.75,21.5,False,4,33,June–July,Slower-moving
+85183A,2011-06-12,Weekday mean,6.5,13.0,False,29,42,June–July,Slower-moving
+85183A,2011-06-19,Weekday mean,12.0,24.0,False,13,24,June–July,Slower-moving
+85183A,2011-06-26,Weekday mean,14.0,28.0,False,11,23,June–July,Slower-moving
+85183A,2011-07-03,Weekday mean,14.25,28.5,False,12,42,June–July,Slower-moving
+85183A,2011-07-10,Weekday mean,16.25,32.5,False,30,44,June–July,Slower-moving
+85203,2011-06-05,Weekday mean,3.0,6.0,False,5,5,June–July,Slower-moving
+85203,2011-06-12,Weekday mean,3.5,7.0,False,0,1,June–July,Slower-moving
+85203,2011-06-19,Weekday mean,2.5,5.0,False,1,2,June–July,Slower-moving
+85203,2011-06-26,Weekday mean,1.75,3.5,False,1,7,June–July,Slower-moving
+85203,2011-07-03,Weekday mean,1.75,3.5,False,6,8,June–July,Slower-moving
+85203,2011-07-10,Weekday mean,2.0,4.0,False,2,17,June–July,Slower-moving
+16011,2011-06-05,ARIMA,36.463492172469444,73.11483495579154,False,0,0,June–July,Slower-moving
+16011,2011-06-12,ARIMA,33.204490620930365,68.12135750952962,False,0,4,June–July,Slower-moving
+16011,2011-06-19,ARIMA,31.584667198307837,65.50298553663318,False,4,4,June–July,Slower-moving
+16011,2011-06-26,ARIMA,30.878961789903297,64.22101674089161,False,0,0,June–July,Slower-moving
+16011,2011-07-03,ARIMA,29.896273982721574,62.49182921723226,False,0,36,June–July,Slower-moving
+16011,2011-07-10,ARIMA,29.092501571207197,61.01579580297995,False,36,36,June–July,Slower-moving
+20653,2011-06-05,ARIMA,0.0,0.0,True,0,6,June–July,Slower-moving
+20653,2011-06-12,ARIMA,1.2910658925387355,2.846873556412041,False,6,7,June–July,Slower-moving
+20653,2011-06-19,ARIMA,2.645058693684968,4.701958619516955,False,1,8,June–July,Slower-moving
+20653,2011-06-26,ARIMA,1.9179881408637662,3.7188388289266183,False,7,7,June–July,Slower-moving
+20653,2011-07-03,ARIMA,2.6051873799993377,4.685211894952319,False,0,4,June–July,Slower-moving
+20653,2011-07-10,ARIMA,1.5934041753330495,3.3139807790041815,False,4,5,June–July,Slower-moving
+20857,2011-06-05,ARIMA,1.7006808026237916,3.576443953587864,False,0,0,June–July,Slower-moving
+20857,2011-06-12,ARIMA,1.6044469621650725,3.3773649568857587,False,0,0,June–July,Slower-moving
+20857,2011-06-19,ARIMA,1.5227535662762082,3.2085736324487133,False,0,0,June–July,Slower-moving
+20857,2011-06-26,ARIMA,1.4455236475470297,3.0472397899935673,False,0,0,June–July,Slower-moving
+20857,2011-07-03,ARIMA,1.3755302916996852,2.9020022538117654,False,0,0,June–July,Slower-moving
+20857,2011-07-10,ARIMA,1.3019435747890917,2.747458809331528,False,0,0,June–July,Slower-moving
+21873,2011-06-05,ARIMA,12.982700452732422,26.862654579401745,False,24,25,June–July,Slower-moving
+21873,2011-06-12,ARIMA,13.400009211193922,27.432244955967285,False,1,1,June–July,Slower-moving
+21873,2011-06-19,ARIMA,12.132005416623516,25.899331987758195,False,0,0,June–July,Slower-moving
+21873,2011-06-26,ARIMA,11.907291768258244,25.49753562285057,False,0,5,June–July,Slower-moving
+21873,2011-07-03,ARIMA,11.747616818424431,25.170409685366643,False,5,8,June–July,Slower-moving
+21873,2011-07-10,ARIMA,11.811263055623536,25.146625589098644,False,3,3,June–July,Slower-moving
+22074,2011-06-05,ARIMA,14.62611586665624,32.207013492628754,False,1,1,June–July,Slower-moving
+22074,2011-06-12,ARIMA,14.45250693183506,31.824845134631197,False,0,1,June–July,Slower-moving
+22074,2011-06-19,ARIMA,14.248435757941591,31.403531629845663,False,1,1,June–July,Slower-moving
+22074,2011-06-26,ARIMA,14.077035429320677,31.03349229470678,False,0,0,June–July,Slower-moving
+22074,2011-07-03,ARIMA,13.890184443379429,30.6401165692142,False,0,1,June–July,Slower-moving
+22074,2011-07-10,ARIMA,13.712196383812033,30.26078874678125,False,1,1,June–July,Slower-moving
+22123,2011-06-05,ARIMA,2.703477209902509,5.379616049397471,False,2,15,June–July,Slower-moving
+22123,2011-06-12,ARIMA,2.6443670817445444,5.311389974987018,False,13,16,June–July,Slower-moving
+22123,2011-06-19,ARIMA,2.821361252807795,5.6167521002691565,False,3,6,June–July,Slower-moving
+22123,2011-06-26,ARIMA,2.7285632381130416,5.525283449115593,False,3,40,June–July,Slower-moving
+22123,2011-07-03,ARIMA,2.8262012638124134,5.626524151246345,False,37,37,June–July,Slower-moving
+22123,2011-07-10,ARIMA,2.818167201083607,6.404461989326141,False,0,3,June–July,Slower-moving
+22700,2011-06-05,ARIMA,16.989610979955888,33.97594024971828,False,3,3,June–July,Slower-moving
+22700,2011-06-12,ARIMA,16.81821477558463,33.633504738012064,False,0,0,June–July,Slower-moving
+22700,2011-06-19,ARIMA,16.61888968151735,33.2351097731033,False,0,2,June–July,Slower-moving
+22700,2011-06-26,ARIMA,16.41178054240984,32.82125893604716,False,2,2,June–July,Slower-moving
+22700,2011-07-03,ARIMA,16.24222428914974,32.482485056657076,False,0,1,June–July,Slower-moving
+22700,2011-07-10,ARIMA,16.051152167965355,32.1006760711451,False,1,1,June–July,Slower-moving
+22783,2011-06-05,ARIMA,2.405505599392139,4.83884341662214,False,74,274,June–July,Slower-moving
+22783,2011-06-12,ARIMA,3.328093888155706,6.659772545821885,False,200,200,June–July,Slower-moving
+22783,2011-06-19,ARIMA,5.7684495849002015,11.534067907477537,False,0,0,June–July,Slower-moving
+22783,2011-06-26,ARIMA,5.707967572200351,11.413177366520948,False,0,0,June–July,Slower-moving
+22783,2011-07-03,ARIMA,5.638046914051728,11.273437119357897,False,0,0,June–July,Slower-moving
+22783,2011-07-10,ARIMA,5.570106942418045,11.137653607323728,False,0,0,June–July,Slower-moving
+79302M,2011-06-05,ARIMA,5.040474535728129,10.187309378924066,False,1,1,June–July,Slower-moving
+79302M,2011-06-12,ARIMA,5.088819728551348,10.185060021396517,False,0,2,June–July,Slower-moving
+79302M,2011-06-19,ARIMA,4.925467875561023,9.957837084595772,False,2,2,June–July,Slower-moving
+79302M,2011-06-26,ARIMA,4.8952105629473674,9.889998154033531,False,0,0,June–July,Slower-moving
+79302M,2011-07-03,ARIMA,4.827502486334365,9.761896507813423,False,0,2,June–July,Slower-moving
+79302M,2011-07-10,ARIMA,4.768681250648689,9.644668916581258,False,2,14,June–July,Slower-moving
+84819,2011-06-05,ARIMA,6.804596390901121,14.43722103374306,False,0,0,June–July,Slower-moving
+84819,2011-06-12,ARIMA,6.715647463432283,14.250878139926188,False,0,3,June–July,Slower-moving
+84819,2011-06-19,ARIMA,6.632413687282189,14.076078845540593,False,3,3,June–July,Slower-moving
+84819,2011-06-26,ARIMA,6.890520524105163,14.300609296996958,False,0,0,June–July,Slower-moving
+84819,2011-07-03,ARIMA,6.506118375059667,13.807858814036617,False,0,3,June–July,Slower-moving
+84819,2011-07-10,ARIMA,6.423469870400242,13.636775561606754,False,3,3,June–July,Slower-moving
+85183A,2011-06-05,ARIMA,12.467442402623231,24.983657420221196,False,4,33,June–July,Slower-moving
+85183A,2011-06-12,ARIMA,12.409827914139779,24.821060195708835,False,29,42,June–July,Slower-moving
+85183A,2011-06-19,ARIMA,12.658430797780037,25.28508875977034,False,13,24,June–July,Slower-moving
+85183A,2011-06-26,ARIMA,12.653416297951232,25.292745761509515,False,11,23,June–July,Slower-moving
+85183A,2011-07-03,ARIMA,12.630387645266165,25.24908975381385,False,12,42,June–July,Slower-moving
+85183A,2011-07-10,ARIMA,12.638851776377905,25.255813771432585,False,30,44,June–July,Slower-moving
+85203,2011-06-05,ARIMA,9.692444875766299,21.35495058261433,False,5,5,June–July,Slower-moving
+85203,2011-06-12,ARIMA,10.156239965592501,22.047917980039326,False,0,1,June–July,Slower-moving
+85203,2011-06-19,ARIMA,9.116663433698195,20.238171311710456,False,1,2,June–July,Slower-moving
+85203,2011-06-26,ARIMA,8.76947857803777,19.572243124602366,False,1,7,June–July,Slower-moving
+85203,2011-07-03,ARIMA,8.575891578440501,19.1599037470272,False,6,8,June–July,Slower-moving
+85203,2011-07-10,ARIMA,9.76738563837441,21.086664760742487,False,2,17,June–July,Slower-moving

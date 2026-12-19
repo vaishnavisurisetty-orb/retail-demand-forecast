@@ -1,0 +1,21 @@
+{
+  "default": {
+    "max_depth": 4,
+    "eta": 0.08,
+    "min_child_weight": 8,
+    "subsample": 0.9,
+    "colsample_bytree": 0.9,
+    "reg_lambda": 5.0,
+    "rounds": 70
+  },
+  "optimized": {
+    "max_depth": 4,
+    "eta": 0.14447922906067878,
+    "min_child_weight": 33,
+    "subsample": 0.9830725854779467,
+    "colsample_bytree": 0.6553787080648366,
+    "reg_lambda": 1.1407797829608146,
+    "rounds": 45
+  },
+  "optuna_objective_pct": 79.5141372680664
+}
